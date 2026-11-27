@@ -1,85 +1,157 @@
 {
-  "version": "1.2",
-  "generatedAt": "2026-10-26T16:34:43.631Z",
+  "version": "1.9",
+  "generatedAt": "2026-10-26T10:00:00.641Z",
   "assessment": {
     "toeName": "Substation Cellular Router (TW800 Series)",
     "docMeta": {
       "toeName": "Substation Cellular Router (TW800 Series)",
       "description": "Industrial 4G LTE cellular router designed for energy sector substation automation. Supports all LTE bands including 450 MHz (B31/B72), Dual SIM with auto-fallback, TPM 2.0, and IPv4/IPv6 dual-stack. Features OpenVPN and IPSec VPN, dual APN for traffic separation, and integrated firewall. DIN-rail metal housing, 12–48 V DC input, high EMC immunity per EN 61000-4. Managed centrally via Smart EMS with zero-touch provisioning.",
-      "generatedAt": "2026-10-26T16:34:43.631Z"
+      "supportDuration": "5 years",
+      "generatedAt": "2026-10-26T10:00:00.641Z"
     },
     "answerRationales": [
       {
         "questionCode": "QI2",
         "questionText": "Does the product process personal data?\nExamples: address labels",
-        "rationale": "The router processes account/network identifiers, logs, credentials and transported customer traffic or diagnostic packet captures. Network cameras are foreseeable connected equipment, so identifiable images may be carried and exposed if the router is compromised. Significant personal-data impact is a conservative scenario assumption; actual payload, sensitivity, volume and retention are unconfirmed."
+        "rationale": "The router processes account/network identifiers, logs, credentials and transported customer traffic or diagnostic packet captures. Network cameras are foreseeable connected equipment, so identifiable images may be carried and exposed if the router is compromised. Significant personal-data impact is a conservative scenario assumption; actual payload, sensitivity, volume and retention are unconfirmed.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.050Z"
+        }
       },
       {
         "questionCode": "QI3",
         "questionText": "Does the product contain ACME Security's or your customers' intellectual property?\nNote: Only IP which is part of / accessible by the firmware / software in the product is in scope of this question. Gaining access to optical and mechanical IP are not covered by this question (and the cybersecurity risk analysis)",
-        "rationale": "Embedded router firmware, protocol/security implementations and any uploaded application code. Conventional routing/VPN functionality is assumed to have limited innovation value; no high-value customer algorithm or proprietary process logic is evidenced. Exact commercial IP value requires owner confirmation."
+        "rationale": "Embedded router firmware, protocol/security implementations and any uploaded application code. Conventional routing/VPN functionality is assumed to have limited innovation value; no high-value customer algorithm or proprietary process logic is evidenced. Exact commercial IP value requires owner confirmation.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.051Z"
+        }
       },
       {
         "questionCode": "QI5",
         "questionText": "Does the product contain credentials / cryptographic keys that allow access to sensitive data or to systems in the product's operational environment? (Note: this includes cryptographic data introduced by the customer.)",
-        "rationale": "VPN keys/certificates and local or external-AAA credentials can grant access to router management and connected operational networks. Affected assets include router configuration, remote VPN/control systems and IED/RTU communications. Major disturbance assumes loss or misuse of this access disrupts field monitoring/control; fatal injury or plant destruction is not established by the manuals."
+        "rationale": "VPN keys/certificates and local or external-AAA credentials can grant access to router management and connected operational networks. Affected assets include router configuration, remote VPN/control systems and IED/RTU communications. Major disturbance assumes loss or misuse of this access disrupts field monitoring/control; fatal injury or plant destruction is not established by the manuals.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.053Z"
+        }
       },
       {
         "questionCode": "QI6",
         "questionText": "Can a loss of availability of the product (or its communication) endanger the health of people?\n(Consider how the operational environment reacts to a loss of availability of the product.)",
-        "rationale": "Assessment scenario: interruption of IED/RTU monitoring/control communication can delay detection or response to unsafe field conditions. Potentially dangerous situation is an assumed deployment consequence; the router is not a safety function and independent interlocks, redundancy and fail-safe responses are unconfirmed. No life-threatening consequence is established by the manuals."
+        "rationale": "Assessment scenario: interruption of IED/RTU monitoring/control communication can delay detection or response to unsafe field conditions. Potentially dangerous situation is an assumed deployment consequence; the router is not a safety function and independent interlocks, redundancy and fail-safe responses are unconfirmed. No life-threatening consequence is established by the manuals.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.055Z"
+        }
       },
       {
         "questionCode": "QI10",
         "questionText": "Can a manipulated product (or its communication) endanger the health of people? Also consider cases where the product is used against its intended use or misconfigured!",
-        "rationale": "Assessment scenario: malicious routing, firewall or VPN changes, or altered operational traffic, could prevent correct monitoring/control or contribute to unsafe field operation. The potentially dangerous rating reflects the existing substation use case and foreseeable misconfiguration. Downstream command validation, independent safety safeguards and redundancy are unconfirmed; fatal injury is not established by the manuals."
+        "rationale": "Assessment scenario: malicious routing, firewall or VPN changes, or altered operational traffic, could prevent correct monitoring/control or contribute to unsafe field operation. The potentially dangerous rating reflects the existing substation use case and foreseeable misconfiguration. Downstream command validation, independent safety safeguards and redundancy are unconfirmed; fatal injury is not established by the manuals.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.043Z"
+        }
       },
       {
         "questionCode": "QI11",
         "questionText": "Can a manipulated product disclose personal data to an attacker? Also consider cases where the product is used against its intended use or misconfigured!",
-        "rationale": "A compromised router may expose account-linked identifiers, logs, packet captures and customer traffic. Network cameras are foreseeable connected equipment and can carry identifiable images. Significant impact assumes such images or other personal payload are accessible following compromise; actual data categories, scale and deployed encryption require confirmation."
+        "rationale": "A compromised router may expose account-linked identifiers, logs, packet captures and customer traffic. Network cameras are foreseeable connected equipment and can carry identifiable images. Significant impact assumes such images or other personal payload are accessible following compromise; actual data categories, scale and deployed encryption require confirmation.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.044Z"
+        }
       },
       {
         "questionCode": "QI12",
         "questionText": "Can a manipulated product disclose intellectual property to an attacker? Also consider cases where the product is used against its intended use or misconfigured!\n\nNote that this includes both ACME Security's and your customers' IP.",
-        "rationale": "Embedded router firmware and uploaded application code; potentially customer network/configuration information carried in backups or diagnostics. The rating assumes conventional routing/security logic rather than a demonstrated highly innovative algorithm or substantial proprietary process data. Owner validation is needed for actual IP value."
+        "rationale": "Embedded router firmware and uploaded application code; potentially customer network/configuration information carried in backups or diagnostics. The rating assumes conventional routing/security logic rather than a demonstrated highly innovative algorithm or substantial proprietary process data. Owner validation is needed for actual IP value.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.045Z"
+        }
       },
       {
         "questionCode": "QI13",
         "questionText": "Can a manipulated product disclose credentials / cryptographic material to an attacker? Also consider cases where the product does not disclose the material but misuses its access to other systems! (E.g., product contains access credentials to store data on a server.)",
-        "rationale": "VPN certificates/private keys, pre-shared secrets, local administrator passwords and external-service/AAA credentials. Disclosure or misuse could give access to router configuration and operational networks, disrupt routing/VPN links or support further attacks on IED/RTU and remote management/control systems. Major disturbance is the retained deployment assumption; no fatal injury or plant destruction claim is inferred."
+        "rationale": "VPN certificates/private keys, pre-shared secrets, local administrator passwords and external-service/AAA credentials. Disclosure or misuse could give access to router configuration and operational networks, disrupt routing/VPN links or support further attacks on IED/RTU and remote management/control systems. Major disturbance is the retained deployment assumption; no fatal injury or plant destruction claim is inferred.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.046Z"
+        }
       },
       {
         "questionCode": "QIE2",
         "questionText": "Does the product support authentication at any level (e.g., RADIUS, logins, JWTs, session cookies, MAC Authentication Bypass)?",
-        "rationale": "Router management credentials and session tokens (loal or external-AAA logins, RADIUS secrets, web/API sssions) could leak through unauthenticated access. Afected assets are these credentials and the account dentifiers they carry. Low personal-data impact is aconservative scenario assumption; no further persona data is evidenced on this path."
+        "rationale": "Router management credentials and session tokens (loal or external-AAA logins, RADIUS secrets, web/API sssions) could leak through unauthenticated access. Afected assets are these credentials and the account dentifiers they carry. Low personal-data impact is aconservative scenario assumption; no further persona data is evidenced on this path.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.060Z"
+        }
       },
       {
         "questionCode": "QIE7b",
         "questionText": "Does the product maintain security logs?",
-        "rationale": "Router security logs (authentication, configuration-cange and firewall/VPN events) could be manipulated s they are no longer trustworthy for diagnosis or incdent analysis. Affected assets are the security logsand the event history they provide. Disturbance assues the operator can restore trustworthy logging by rset or reconfiguration; no regulatory traceability rquirement is evidenced (QIE8 = No)."
+        "rationale": "Router security logs (authentication, configuration-cange and firewall/VPN events) could be manipulated s they are no longer trustworthy for diagnosis or incdent analysis. Affected assets are the security logsand the event history they provide. Disturbance assues the operator can restore trustworthy logging by rset or reconfiguration; no regulatory traceability rquirement is evidenced (QIE8 = No).",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.066Z"
+        }
       },
       {
         "questionCode": "QA5",
         "questionText": "Does the product support wireless connections?",
-        "rationale": "Cellular modem/client connecting over 2G/3G/4G carrier networks; SIM/APN settings and VPN endpoints are configured by administrators. SMS management is also documented. Optional hardware variants provide Wi-Fi access point/client functions. Exact variant and deployed service restrictions are unconfirmed; carrier access control alone does not establish trustworthy communicating peers."
+        "rationale": "Cellular modem/client connecting over 2G/3G/4G carrier networks; SIM/APN settings and VPN endpoints are configured by administrators. SMS management is also documented. Optional hardware variants provide Wi-Fi access point/client functions. Exact variant and deployed service restrictions are unconfirmed; carrier access control alone does not establish trustworthy communicating peers.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.037Z"
+        }
       },
       {
         "questionCode": "QA8",
         "questionText": "Does the product offer a configuration interface?",
-        "rationale": "WebUI/CLI configuration requires local administrator credentials or configured external AAA; standard accounts are read-only. Configurable service enablement, source-IP/port ACLs, HTTPS/SSH and inactivity timeouts restrict access. This is a documented mechanism, not confirmation of the deployed settings; default credentials must be changed and insecure/exposed services restricted."
+        "rationale": "WebUI/CLI configuration requires local administrator credentials or configured external AAA; standard accounts are read-only. Configurable service enablement, source-IP/port ACLs, HTTPS/SSH and inactivity timeouts restrict access. This is a documented mechanism, not confirmation of the deployed settings; default credentials must be changed and insecure/exposed services restricted.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.040Z"
+        }
       },
       {
         "questionCode": "QA10a",
         "questionText": "Does the product communicate with an external system locally (e.g., a USB stick, an SD card, an RFID tag)?",
-        "rationale": "SIM interfaces exchange subscriber/authentication data with the local modem. The serial console exchanges administration commands; variant-dependent RS232/RS485 and digital I/O may exchange field-equipment data or control signals. Optional interfaces and connected devices are not confirmed and are not assumed trustworthy. No USB or SD interface is inferred."
+        "rationale": "SIM interfaces exchange subscriber/authentication data with the local modem. The serial console exchanges administration commands; variant-dependent RS232/RS485 and digital I/O may exchange field-equipment data or control signals. Optional interfaces and connected devices are not confirmed and are not assumed trustworthy. No USB or SD interface is inferred.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.022Z"
+        }
       },
       {
         "questionCode": "QA10b",
         "questionText": "Does the product communicate with an external system on the Internet (e.g., an untrusted 3rd party backend, a vendor cloud service, a vendor server system)?",
-        "rationale": "Remote VPN peers and control/management systems exchange operational traffic, routing information and VPN authentication material. Configured services may communicate with external AAA, DNS/DDNS, NTP, syslog, email and certificate/SCEP servers. Exact deployment and peer trust are unconfirmed, so external systems are treated as untrusted in the worst case."
+        "rationale": "Remote VPN peers and control/management systems exchange operational traffic, routing information and VPN authentication material. Configured services may communicate with external AAA, DNS/DDNS, NTP, syslog, email and certificate/SCEP servers. Exact deployment and peer trust are unconfirmed, so external systems are treated as untrusted in the worst case.",
+        "provenance": {
+          "kind": "human",
+          "label": "",
+          "at": "2026-10-26T10:00:00.023Z"
+        }
       }
-    ]
+    ],
+    "attachments": []
   },
   "risks": {
     "initial": [
@@ -19421,8 +19493,13 @@
       "acceptance": {
         "by": "user-example-alice",
         "byName": "Alice Example",
-        "at": "2026-10-26T16:34:43.577Z",
-        "owner": "Alice"
+        "at": "2026-10-26T10:00:00.630Z",
+        "owner": "Alice",
+        "provenance": {
+          "kind": "human",
+          "label": "Alice Example",
+          "at": "2026-10-26T10:00:00.630Z"
+        }
       }
     },
     {
@@ -19472,16 +19549,28 @@
       "acceptance": {
         "by": "user-example-alice",
         "byName": "Alice Example",
-        "at": "2026-10-26T16:34:43.600Z",
+        "at": "2026-10-26T10:00:00.634Z",
         "owner": "Alice",
-        "reviewBy": "2026-10-30"
+        "reviewBy": "2026-10-30",
+        "provenance": {
+          "kind": "human",
+          "label": "Alice Example",
+          "at": "2026-10-26T10:00:00.634Z"
+        }
       }
+    },
+    {
+      "code": "QI-24",
+      "severity": "warning",
+      "message": "The Accept threshold has no recorded basis. Record the methodology or policy it follows and why this level follows from it.",
+      "stakeholders": [],
+      "acceptance": null
     }
   ],
   "projections": {
     "resultSummary": {
-      "totalQuestions": 49,
-      "answeredQuestions": 49,
+      "totalQuestions": 47,
+      "answeredQuestions": 47,
       "unansweredQuestions": 0,
       "activeDSCount": 14,
       "activeStepsCount": 40,
@@ -19501,7 +19590,7 @@
       },
       "qiSummary": {
         "errors": 0,
-        "warnings": 2,
+        "warnings": 3,
         "info": 8
       }
     },
@@ -19510,7 +19599,7 @@
         "catalog": {
           "id": "cra",
           "name": "Cyber Resilience Act (Regulation (EU) 2024/2847): Annex I Part I, Annex I Part II, Annex II",
-          "version": "1.0",
+          "version": "1.1",
           "asOf": "2026-09-26",
           "kind": "Regulation",
           "licence": "EU law; free to reproduce.",
@@ -19523,10 +19612,10 @@
         },
         "summary": {
           "total": 41,
-          "addressedFull": 7,
-          "addressedPartial": 0,
+          "addressedFull": 8,
+          "addressedPartial": 9,
           "notApplicable": 0,
-          "notAddressed": 28,
+          "notAddressed": 18,
           "notJudgeable": 6
         },
         "entries": [
@@ -19975,9 +20064,9 @@
             "summary": {
               "total": 24,
               "addressedFull": 7,
-              "addressedPartial": 0,
+              "addressedPartial": 9,
               "notApplicable": 0,
-              "notAddressed": 17,
+              "notAddressed": 8,
               "notJudgeable": 0
             }
           },
@@ -19991,8 +20080,8 @@
             "addressedRiskIds": [],
             "mitigatedRiskIds": [],
             "assessmentEvidence": {
-              "totalQuestions": 61,
-              "answeredQuestions": 61,
+              "totalQuestions": 59,
+              "answeredQuestions": 59,
               "totalRisks": 160,
               "decidedRisks": 160,
               "decidedAutomatically": 39,
@@ -20064,7 +20153,7 @@
               "R27-3-11"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "b",
@@ -20764,7 +20853,7 @@
               }
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "d.2",
@@ -20802,7 +20891,7 @@
               "R45"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "e",
@@ -20991,7 +21080,7 @@
               }
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "f",
@@ -21339,7 +21428,7 @@
               }
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "f.2",
@@ -21584,7 +21673,7 @@
               }
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "k",
@@ -21658,7 +21747,7 @@
               "R27-3-11"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "l",
@@ -21859,7 +21948,7 @@
               "R30"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "m.2",
@@ -21968,7 +22057,7 @@
               "R36-7-19-18-32"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "annex-i-part-ii",
@@ -22224,10 +22313,10 @@
             "verdict": "not_met",
             "summary": {
               "total": 9,
-              "addressedFull": 0,
+              "addressedFull": 1,
               "addressedPartial": 0,
               "notApplicable": 0,
-              "notAddressed": 3,
+              "notAddressed": 2,
               "notJudgeable": 6
             }
           },
@@ -22352,21 +22441,15 @@
             "title": "<the type of technical security support offered by the manufacturer and until when it will be provided, at the very least until when users can expect to receive security updates>",
             "parentId": "annex-ii",
             "depth": 1,
-            "basis": "questions",
+            "basis": "documentation",
             "implementingCountermeasures": [],
             "addressedRiskIds": [],
             "mitigatedRiskIds": [],
-            "boundQuestions": [
-              {
-                "questionCode": "QVH12",
-                "answered": true,
-                "answer1": "No",
-                "answer2": null,
-                "rationale": ""
-              }
-            ],
-            "verdict": "not_met",
-            "outcome": "notAddressed"
+            "documentationEvidence": {
+              "source": "supportDuration"
+            },
+            "verdict": "addressed",
+            "outcome": "addressedFull"
           },
           {
             "controlId": "II-9",
@@ -22384,7 +22467,220 @@
             "notJudgeable": "no_binding_available",
             "outcome": "notJudgeable"
           }
-        ]
+        ],
+        "statement": {
+          "referenceSet": 41,
+          "excluded": 0,
+          "resultingSet": 41,
+          "withdrawn": 0,
+          "rows": [
+            {
+              "controlId": "1",
+              "title": "Products with digital elements shall be designed, developed and produced in such a way that they ensure an appropriate level of cybersecurity based on the risks.",
+              "status": "applicable"
+            },
+            {
+              "controlId": "a",
+              "title": "be made available on the market without known exploitable vulnerabilities",
+              "status": "applicable"
+            },
+            {
+              "controlId": "b.1",
+              "title": "a secure by default configuration, unless otherwise agreed for a tailor-made product",
+              "status": "applicable"
+            },
+            {
+              "controlId": "b.2",
+              "title": "the possibility to reset the product to its original state",
+              "status": "applicable"
+            },
+            {
+              "controlId": "c.1",
+              "title": "vulnerabilities can be addressed through security updates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "c.2",
+              "title": "automatic security updates, installed within an appropriate timeframe and enabled as a default setting, where applicable",
+              "status": "applicable"
+            },
+            {
+              "controlId": "c.3",
+              "title": "a clear and easy-to-use opt-out mechanism",
+              "status": "applicable"
+            },
+            {
+              "controlId": "c.4",
+              "title": "notification of available updates to users",
+              "status": "applicable"
+            },
+            {
+              "controlId": "c.5",
+              "title": "the option to temporarily postpone updates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "d.1",
+              "title": "protection from unauthorised access by appropriate control mechanisms, including authentication, identity or access management systems",
+              "status": "applicable"
+            },
+            {
+              "controlId": "d.2",
+              "title": "report on possible unauthorised access",
+              "status": "applicable"
+            },
+            {
+              "controlId": "e",
+              "title": "protect the confidentiality of stored, transmitted or otherwise processed data, personal or other, such as by encrypting relevant data at rest or in transit by state of the art mechanisms, and by using other technical means",
+              "status": "applicable"
+            },
+            {
+              "controlId": "f.1",
+              "title": "protect the integrity of stored, transmitted or otherwise processed data, commands, programs and configuration against unauthorised manipulation or modification",
+              "status": "applicable"
+            },
+            {
+              "controlId": "f.2",
+              "title": "report on corruptions",
+              "status": "applicable"
+            },
+            {
+              "controlId": "g",
+              "title": "process only data, personal or other, that are adequate, relevant and limited to what is necessary in relation to the intended purpose of the product with digital elements (data minimisation)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "h.1",
+              "title": "protect the availability of essential and basic functions, also after an incident",
+              "status": "applicable"
+            },
+            {
+              "controlId": "h.2",
+              "title": "resilience and mitigation measures against denial-of-service attacks",
+              "status": "applicable"
+            },
+            {
+              "controlId": "i",
+              "title": "minimise the negative impact by the products themselves or connected devices on the availability of services provided by other devices or networks",
+              "status": "applicable"
+            },
+            {
+              "controlId": "j",
+              "title": "be designed, developed and produced to limit attack surfaces, including external interfaces",
+              "status": "applicable"
+            },
+            {
+              "controlId": "k",
+              "title": "be designed, developed and produced to reduce the impact of an incident using appropriate exploitation mitigation mechanisms and techniques",
+              "status": "applicable"
+            },
+            {
+              "controlId": "l.1",
+              "title": "record and monitor relevant internal activity, including access to or modification of data, services or functions",
+              "status": "applicable"
+            },
+            {
+              "controlId": "l.2",
+              "title": "an opt-out mechanism for the user",
+              "status": "applicable"
+            },
+            {
+              "controlId": "m.1",
+              "title": "securely and easily remove on a permanent basis all data and settings",
+              "status": "applicable"
+            },
+            {
+              "controlId": "m.2",
+              "title": "where data can be transferred to other products or systems, ensure this is done securely",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-1",
+              "title": "identify and document vulnerabilities and components contained in products with digital elements, including by drawing up a software bill of materials in a commonly used and machine-readable format covering at the very least the top-level dependencies of the products;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-2",
+              "title": "in relation to the risks posed to products with digital elements, address and remediate vulnerabilities without delay, including by providing security updates; where technically feasible, new security updates shall be provided separately from functionality updates;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-3",
+              "title": "apply effective and regular tests and reviews of the security of the product with digital elements;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-4",
+              "title": "once a security update has been made available, share and publicly disclose information about fixed vulnerabilities, including a description of the vulnerabilities, information allowing users to identify the product with digital elements affected, the impacts of the vulnerabilities, their severity and clear and accessible information helping users to remediate the vulnerabilities; in duly justified cases, where manufacturers consider the security risks of publication to outweigh the security benefits, they may delay making public information regarding a fixed vulnerability until after users have been given the possibility to apply the relevant patch;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-5",
+              "title": "put in place and enforce a policy on coordinated vulnerability disclosure;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-6",
+              "title": "take measures to facilitate the sharing of information about potential vulnerabilities in their product with digital elements as well as in third-party components contained in that product, including by providing a contact address for the reporting of the vulnerabilities discovered in the product with digital elements;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-7",
+              "title": "provide for mechanisms to securely distribute updates for products with digital elements to ensure that vulnerabilities are fixed or mitigated in a timely manner and, where applicable for security updates, in an automatic manner;",
+              "status": "applicable"
+            },
+            {
+              "controlId": "P2-8",
+              "title": "ensure that, where security updates are available to address identified security issues, they are disseminated without delay and, unless otherwise agreed between a manufacturer and a business user in relation to a tailor-made product with digital elements, free of charge, accompanied by advisory messages providing users with the relevant information, including on potential action to be taken.",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-1",
+              "title": "<the name, registered trade name or registered trade mark of the manufacturer, and the postal address and the email address at which the manufacturer can be contacted, on the product or, where that is not possible, on its packaging or in a document accompanying the product>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-2",
+              "title": "<point of contact where information about cybersecurity vulnerabilities of the product can be reported and received>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-3",
+              "title": "<the correct identification of the type, batch, version or serial number or other element allowing the identification of the product and the corresponding instructions and user information>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-4",
+              "title": "<the intended use, including the security environment provided by the manufacturer, as well as the product’s essential functionalities and information about the security properties>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-5",
+              "title": "<any known or foreseeable circumstance, related to the use of the product with digital elements in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which may lead to significant cybersecurity risks>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-6",
+              "title": "<if and, where applicable, where the software bill of materials can be accessed>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-7",
+              "title": "<where applicable, the internet address at which the EU declaration of conformity can be accessed>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-8",
+              "title": "<the type of technical security support offered by the manufacturer and until when it will be provided, at the very least until when users can expect to receive security updates>",
+              "status": "applicable"
+            },
+            {
+              "controlId": "II-9",
+              "title": "<detailed instructions or an internet address referring to such detailed instructions and information on:\n(a) the necessary measures during initial commissioning and throughout the lifetime of the product to ensure its secure use;\n(b) how changes to the product can affect the security of data;\n(c) how security-relevant updates can be installed;\n(d) the secure decommissioning of the product, including information on how user data can be securely removed>",
+              "status": "applicable"
+            }
+          ]
+        }
       },
       {
         "catalog": {
@@ -22422,9 +22718,9 @@
         "summary": {
           "total": 130,
           "addressedFull": 8,
-          "addressedPartial": 0,
+          "addressedPartial": 14,
           "notApplicable": 0,
-          "notAddressed": 54,
+          "notAddressed": 40,
           "notJudgeable": 68
         },
         "entries": [
@@ -22672,7 +22968,7 @@
               "R27-16"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "CR 1.9",
@@ -22763,7 +23059,7 @@
               "R27-29"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "CR 1.12",
@@ -23296,7 +23592,7 @@
               "R17-40"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "CR 3.6",
@@ -23424,7 +23720,7 @@
               "R30"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "CR 4.2 RE(1)",
@@ -24070,7 +24366,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "EDR 3.14 RE(1)",
@@ -24096,7 +24392,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "FR 1",
@@ -24537,7 +24833,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "HDR 3.14 RE(1)",
@@ -24563,7 +24859,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 1.6",
@@ -24620,7 +24916,7 @@
               "R2-40"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 1.6 RE(1)",
@@ -24787,7 +25083,7 @@
               "R36-7-19-18-32"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 1.13 RE(1)",
@@ -25144,7 +25440,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 3.14 RE(1)",
@@ -25170,7 +25466,7 @@
               "R22-23"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 5.2",
@@ -25246,7 +25542,7 @@
               "R31"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 5.2 RE(1)",
@@ -25321,7 +25617,7 @@
               "R31"
             ],
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "NDR 5.2 RE(2)",
@@ -25428,7 +25724,665 @@
             "verdict": "not_addressed",
             "outcome": "notAddressed"
           }
-        ]
+        ],
+        "statement": {
+          "referenceSet": 130,
+          "excluded": 0,
+          "resultingSet": 130,
+          "withdrawn": 0,
+          "rows": [
+            {
+              "controlId": "CR 1.1",
+              "title": "CR 1.1 - Human user identification and authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.1 RE(1)",
+              "title": "RE (1) Unique identification and authentication:",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.1 RE(2)",
+              "title": "RE (2) Multifactor authentication for all interfaces",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.2",
+              "title": "CR 1.2 - Software process and device identification and authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.2 RE(1)",
+              "title": "RE (1) Unique identification and authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.3",
+              "title": "CR 1.3 - Account management",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.4",
+              "title": "CR 1.4 - Identifier management",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.5",
+              "title": "CR 1.5 - Authenticator management",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.5 RE(1)",
+              "title": "RE (1) Hardware security for authenticators",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.7",
+              "title": "CR 1.7 - Strength of password-based authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.7 RE(1)",
+              "title": "RE (1) Password generation and lifetime restrictions for human users",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.7 RE(2)",
+              "title": "RE (2) Password lifetime restrictions for all users (human, software process, or device)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.8",
+              "title": "CR 1.8 - Public key infrastructure certificates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.9",
+              "title": "CR 1.9 - Strength of public key-based authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.9 RE(1)",
+              "title": "RE (1) Hardware security for public key-based authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.10",
+              "title": "CR 1.10 - Authenticator feedback",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.11",
+              "title": "CR 1.11 - Unsuccessful login attempts",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.12",
+              "title": "CR 1.12 - System use notification",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.14",
+              "title": "CR 1.14 - Strength of symmetric key-based authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 1.14 RE(1)",
+              "title": "RE (1) Hardware security for symmetric key-based authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.1",
+              "title": "CR 2.1 - Authorization enforcement",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.1 RE(1)",
+              "title": "RE (1) Authorization enforcement for all users (humans, software processes and devices)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.1 RE(2)",
+              "title": "RE (2) Permission mapping to roles",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.1 RE(3)",
+              "title": "RE (3) Supervisor override",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.1 RE(4)",
+              "title": "RE (4) Dual approval",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.2",
+              "title": "CR 2.2 - Wireless use control",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.3",
+              "title": "CR 2.3 - Use control for portable and mobile devices",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.5",
+              "title": "CR 2.5 - Session lock",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.6",
+              "title": "CR 2.6 - Remote session termination",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.7",
+              "title": "CR 2.7 - Concurrent session control",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.8",
+              "title": "CR 2.8 - Auditable events",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.9",
+              "title": "CR 2.9 - Audit storage capacity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.9 RE(1)",
+              "title": "RE (1) Warn when audit record storage capacity threshold reached",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.10",
+              "title": "CR 2.10 - Response to audit processing failures",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.11",
+              "title": "CR 2.11 - Timestamps",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.11 RE(1)",
+              "title": "RE (1) Time synchronization",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.11 RE(2)",
+              "title": "RE (2) Protection of time source integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.12",
+              "title": "CR 2.12 - Non -repudiation",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 2.12 RE(1)",
+              "title": "RE (1) Non -repudiation for all users",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.1",
+              "title": "CR 3.1 - Communication integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.1 RE(1)",
+              "title": "RE (1) Communication authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.3",
+              "title": "CR 3.3 - Security functionality verification",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.3 RE(1)",
+              "title": "RE (1) Security functionality verification during normal operation",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.4",
+              "title": "CR 3.4 - Software and information integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.4 RE(1)",
+              "title": "RE (1) Authenticity of software and information",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.4 RE(2)",
+              "title": "RE (2) Automated notification of integrity violations",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.5",
+              "title": "CR 3.5 - Input validation",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.6",
+              "title": "CR 3.6 - Deterministic output",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.7",
+              "title": "CR 3.7 - Error handling",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.8",
+              "title": "CR 3.8 - Session integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.9",
+              "title": "CR 3.9 - Protection of audit information",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 3.9 RE(1)",
+              "title": "RE (1) Audit records on write -once media",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 4.1",
+              "title": "CR 4.1 - Information confidentiality",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 4.2",
+              "title": "CR 4.2 - Information persistence",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 4.2 RE(1)",
+              "title": "RE (1) Erase of shared memory resources",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 4.2 RE(2)",
+              "title": "RE (2) Erase verification",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 4.3",
+              "title": "CR 4.3 - Use of cryptography",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 5.1",
+              "title": "CR 5.1 - Network segmentation",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 6.1",
+              "title": "CR 6.1 - Audit log accessibility",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 6.1 RE(1)",
+              "title": "RE (1) Programmatic access to audit logs",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 6.2",
+              "title": "CR 6.2 - Continuous monitoring",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.1",
+              "title": "CR 7.1 - Denial of service protection RE(1) Manage communication load from component",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.2",
+              "title": "CR 7.2 - Resource management",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.3",
+              "title": "CR 7.3 - Control system backup",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.3 RE(1)",
+              "title": "RE (1) Backup integrity verification",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.4",
+              "title": "CR 7.4 - Control system recovery and reconstitution",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.5",
+              "title": "CR 7.5 - Emergency power",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.6",
+              "title": "CR 7.6 - Network and security configuration settings",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.6 RE(1)",
+              "title": "RE (1) Machine-readable reporting of current security settings",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.7",
+              "title": "CR 7.7 - Least functionality",
+              "status": "applicable"
+            },
+            {
+              "controlId": "CR 7.8",
+              "title": "CR 7.8 - Control system component inventory",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 2.4",
+              "title": "EDR 2.4 - Mobile code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 2.4 RE(1)",
+              "title": "RE (1) Mobile code authenticity check",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 2.13",
+              "title": "EDR 2.13 - Use of physical diagnostic and test interfaces",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 2.13 RE(1)",
+              "title": "RE (1) Active monitoring",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.2",
+              "title": "EDR 3.2 - Protection from malicious code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.10",
+              "title": "EDR 3.10 - Support for updates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.10 RE(1)",
+              "title": "RE (1) Update authenticity and integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.11",
+              "title": "EDR 3.11 - Physical tamper resistance and detection",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.11 RE(1)",
+              "title": "RE (1) Notification of a tampering attempt",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.12",
+              "title": "EDR 3.12 - Provisioning product supplier roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.13",
+              "title": "EDR 3.13 - Provisioning asset owner roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.14",
+              "title": "EDR 3.14 - Integrity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "EDR 3.14 RE(1)",
+              "title": "RE (1) Authenticity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 1",
+              "title": "FR 1 - Identification and authentication control (IAC)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 2",
+              "title": "FR 2 - Use control (UC)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 3",
+              "title": "FR 3 - System integrity (SI)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 4",
+              "title": "FR 4 - Data confidentiality (DC)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 5",
+              "title": "FR 5 - Restricted data flow (RDF)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 6",
+              "title": "FR 6 - Timely response to events (TRE)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "FR 7",
+              "title": "FR 7 - Resource availability (RA)",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 2.4",
+              "title": "HDR 2.4 - Mobile code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 2.4 RE(1)",
+              "title": "RE (1) Mobile code authenticity check",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 2.13",
+              "title": "HDR 2.13 - Use of physical diagnostic and test interfaces",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 2.13 RE(1)",
+              "title": "RE (1) Active monitoring",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.2",
+              "title": "HDR 3.2 - Protection from malicious code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.2 RE(1)",
+              "title": "RE (1) Report version of code protection",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.10",
+              "title": "HDR 3.10 - Support for updates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.10 RE(1)",
+              "title": "RE (1) Update authenticity and integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.11",
+              "title": "HDR 3.11 - Physical tamper resistance and detection",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.11 RE(1)",
+              "title": "RE (1) Notification of a tampering attempt",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.12",
+              "title": "HDR 3.12 - Provisioning product supplier roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.13",
+              "title": "HDR 3.13 - Provisioning asset owner roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.14",
+              "title": "HDR 3.14 - Integrity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "HDR 3.14 RE(1)",
+              "title": "RE (1) Authenticity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 1.6",
+              "title": "NDR 1.6 - Wireless access management",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 1.6 RE(1)",
+              "title": "RE (1) Unique identification and authentication",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 1.13",
+              "title": "NDR 1.13 - Access via untrusted networks",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 1.13 RE(1)",
+              "title": "RE (1) Explicit access request approval",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 2.4",
+              "title": "NDR 2.4 - Mobile code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 2.4 RE(1)",
+              "title": "RE (1) Mobile code authenticity check",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 2.13",
+              "title": "NDR 2.13 - Use of physical diagnostic and test interfaces",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 2.13 RE(1)",
+              "title": "RE (1) Active monitoring",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.2",
+              "title": "NDR 3.2 - Protection from malicious code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.10",
+              "title": "NDR 3.10 - Support for updates",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.10 RE(1)",
+              "title": "RE (1) Update authenticity and integrity",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.11",
+              "title": "NDR 3.11 - Physical tamper resistance and detection",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.11 RE(1)",
+              "title": "RE (1) Notification of a tampering attempt",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.12",
+              "title": "NDR 3.12 - Provisioning product supplier roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.13",
+              "title": "NDR 3.13 - Provisioning asset owner roots of trust",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.14",
+              "title": "NDR 3.14 - Integrity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 3.14 RE(1)",
+              "title": "RE (1) Authenticity of the boot process",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 5.2",
+              "title": "NDR 5.2 - Zone boundary protection",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 5.2 RE(1)",
+              "title": "RE (1) Deny all, permit by exception",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 5.2 RE(2)",
+              "title": "RE (2) Island mode",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 5.2 RE(3)",
+              "title": "RE (3) Fail close",
+              "status": "applicable"
+            },
+            {
+              "controlId": "NDR 5.3",
+              "title": "NDR 5.3 - General purpose, person-to-person communication restrictions",
+              "status": "applicable"
+            },
+            {
+              "controlId": "SAR 2.4",
+              "title": "SAR 2.4 - Mobile code",
+              "status": "applicable"
+            },
+            {
+              "controlId": "SAR 2.4 RE(1)",
+              "title": "RE (1) Mobile code authenticity check",
+              "status": "applicable"
+            },
+            {
+              "controlId": "SAR 3.2",
+              "title": "SAR 3.2 - Protection from malicious code",
+              "status": "applicable"
+            }
+          ]
+        }
       },
       {
         "catalog": {
@@ -25466,9 +26420,9 @@
         "summary": {
           "total": 72,
           "addressedFull": 0,
-          "addressedPartial": 2,
+          "addressedPartial": 15,
           "notApplicable": 0,
-          "notAddressed": 46,
+          "notAddressed": 33,
           "notJudgeable": 24
         },
         "entries": [
@@ -25664,9 +26618,9 @@
             "summary": {
               "total": 33,
               "addressedFull": 0,
-              "addressedPartial": 1,
+              "addressedPartial": 7,
               "notApplicable": 0,
-              "notAddressed": 22,
+              "notAddressed": 16,
               "notJudgeable": 10
             }
           },
@@ -25886,7 +26840,7 @@
               "when": "QA5[Yes|*] & QA6[Yes], QA5[Yes|*] & QA10b[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:ACM-2",
@@ -26048,7 +27002,7 @@
               "when": "QA5[Yes|*] & QA6[Yes], QA5[Yes|*] & QA10b[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:AUM",
@@ -26321,7 +27275,7 @@
               "when": "QA5[Yes|*] & QA6[Yes], QA5[Yes|*] & QA10b[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:AUM-1-2",
@@ -26709,7 +27663,7 @@
               "when": "QA5[Yes|*] & QA6[Yes], QA5[Yes|*] & QA10b[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:CCK",
@@ -27007,7 +27961,7 @@
             },
             "notes": "Annex B of the standard names no EN IEC 62443-4-2:2019 requirement for this code; evidence comes only from direct bindings.",
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:GEC-2",
@@ -27174,7 +28128,7 @@
               "when": "QA5[Yes|*] & QA6[Yes], QA5[Yes|*] & QA10b[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-1:NMM",
@@ -28021,9 +28975,9 @@
             "summary": {
               "total": 39,
               "addressedFull": 0,
-              "addressedPartial": 1,
+              "addressedPartial": 8,
               "notApplicable": 0,
-              "notAddressed": 24,
+              "notAddressed": 17,
               "notJudgeable": 14
             }
           },
@@ -28243,7 +29197,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:ACM-2",
@@ -28405,7 +29359,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:AUM",
@@ -28678,7 +29632,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:AUM-1-2",
@@ -29185,7 +30139,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:CCK",
@@ -29386,7 +30340,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:GEC",
@@ -29536,7 +30490,7 @@
             },
             "notes": "Annex B of the standard names no EN IEC 62443-4-2:2019 requirement for this code; evidence comes only from direct bindings.",
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:GEC-2",
@@ -29703,7 +30657,7 @@
               "when": "QA5[Yes|*] & QA6[Yes] & QI2[Yes|*], QA5[Yes|*] & QA10b[Yes|*] & QI2[Yes|*]"
             },
             "verdict": "partial",
-            "outcome": "notAddressed"
+            "outcome": "addressedPartial"
           },
           {
             "controlId": "en-18031-2:GEC-7",
@@ -30428,10 +31382,379 @@
             "notJudgeable": "no_catalog_mapping",
             "outcome": "notJudgeable"
           }
-        ]
+        ],
+        "statement": {
+          "referenceSet": 72,
+          "excluded": 0,
+          "resultingSet": 72,
+          "withdrawn": 0,
+          "rows": [
+            {
+              "controlId": "en-18031-1:ACM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:ACM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-1-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-1-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-5-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-5-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:AUM-6",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:CCK-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:CCK-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:CCK-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:CRY-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-5",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:GEC-6",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:NMM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:RLM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SCM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SCM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SCM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SCM-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SSM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SSM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SSM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SUM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SUM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:SUM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-1:TCM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:ACM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:ACM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-1-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-1-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-2-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-2-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-5-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-5-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:AUM-6",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:CCK-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:CCK-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:CCK-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:CRY-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:DLM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-5",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-6",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:GEC-7",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:LGM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:LGM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:LGM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:LGM-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SCM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SCM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SCM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SCM-4",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SSM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SSM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SSM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SUM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SUM-2",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:SUM-3",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:UNM-1",
+              "title": "",
+              "status": "applicable"
+            },
+            {
+              "controlId": "en-18031-2:UNM-2",
+              "title": "",
+              "status": "applicable"
+            }
+          ]
+        }
       }
     ]
   },
+  "engineVersion": "0.14.0",
   "treatments": [
     {
       "riskId": "R12-16",
@@ -30446,7 +31769,12 @@
       "appliedMitigations": [
         "CM5",
         "CM15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.146Z"
+      }
     },
     {
       "riskId": "R12-16-32",
@@ -30472,7 +31800,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM16"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.150Z"
+      }
     },
     {
       "riskId": "R12-25-32",
@@ -30497,7 +31830,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C32"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.154Z"
+      }
     },
     {
       "riskId": "R12-29-32",
@@ -30522,7 +31860,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.158Z"
+      }
     },
     {
       "riskId": "R12-3-10",
@@ -30536,7 +31879,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.162Z"
+      }
     },
     {
       "riskId": "R12-3-11",
@@ -30550,7 +31898,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.166Z"
+      }
     },
     {
       "riskId": "R12-3-32",
@@ -30575,7 +31928,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.170Z"
+      }
     },
     {
       "riskId": "R12-40",
@@ -30590,7 +31948,12 @@
       "appliedMitigations": [
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.174Z"
+      }
     },
     {
       "riskId": "R12-5",
@@ -30604,7 +31967,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.178Z"
+      }
     },
     {
       "riskId": "R12-5-32",
@@ -30629,7 +31997,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.182Z"
+      }
     },
     {
       "riskId": "R12-7-19-18",
@@ -30644,7 +32017,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.186Z"
+      }
     },
     {
       "riskId": "R12-7-19-18-10",
@@ -30659,7 +32037,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.190Z"
+      }
     },
     {
       "riskId": "R12-7-19-18-11",
@@ -30674,7 +32057,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.194Z"
+      }
     },
     {
       "riskId": "R12-7-19-18-32",
@@ -30689,7 +32077,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.198Z"
+      }
     },
     {
       "riskId": "R12-7-32",
@@ -30714,7 +32107,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned local-network continuity and independent fallback - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.202Z"
+      }
     },
     {
       "riskId": "R13-16",
@@ -30729,7 +32127,12 @@
       "appliedMitigations": [
         "CM5",
         "CM15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.206Z"
+      }
     },
     {
       "riskId": "R13-16-32",
@@ -30755,7 +32158,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM16"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.210Z"
+      }
     },
     {
       "riskId": "R13-25-32",
@@ -30780,7 +32188,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C32"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.214Z"
+      }
     },
     {
       "riskId": "R13-29-32",
@@ -30805,7 +32218,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.218Z"
+      }
     },
     {
       "riskId": "R13-3-10",
@@ -30819,7 +32237,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.222Z"
+      }
     },
     {
       "riskId": "R13-3-11",
@@ -30833,7 +32256,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.226Z"
+      }
     },
     {
       "riskId": "R13-3-32",
@@ -30858,7 +32286,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.230Z"
+      }
     },
     {
       "riskId": "R13-40",
@@ -30873,7 +32306,12 @@
       "appliedMitigations": [
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.234Z"
+      }
     },
     {
       "riskId": "R13-5",
@@ -30887,7 +32325,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.238Z"
+      }
     },
     {
       "riskId": "R13-5-32",
@@ -30912,7 +32355,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM10"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.242Z"
+      }
     },
     {
       "riskId": "R13-7",
@@ -30926,7 +32374,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.246Z"
+      }
     },
     {
       "riskId": "R13-7-19-18",
@@ -30941,7 +32394,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.250Z"
+      }
     },
     {
       "riskId": "R13-7-19-18-10",
@@ -30956,7 +32414,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.254Z"
+      }
     },
     {
       "riskId": "R13-7-19-18-11",
@@ -30971,7 +32434,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.258Z"
+      }
     },
     {
       "riskId": "R13-7-19-18-32",
@@ -30986,7 +32454,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.262Z"
+      }
     },
     {
       "riskId": "R13-7-32",
@@ -31013,7 +32486,12 @@
         "CM1",
         "CM5",
         "CM15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.266Z"
+      }
     },
     {
       "riskId": "R15-16-32",
@@ -31041,7 +32519,12 @@
       "appliedMitigations": [
         "CM1",
         "CM16"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.270Z"
+      }
     },
     {
       "riskId": "R15-25-32",
@@ -31068,7 +32551,12 @@
       "appliedMitigations": [
         "C32",
         "CM1"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.274Z"
+      }
     },
     {
       "riskId": "R15-29-32",
@@ -31095,7 +32583,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.278Z"
+      }
     },
     {
       "riskId": "R15-3-10",
@@ -31110,7 +32603,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.282Z"
+      }
     },
     {
       "riskId": "R15-3-11",
@@ -31125,7 +32623,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.286Z"
+      }
     },
     {
       "riskId": "R15-3-32",
@@ -31152,7 +32655,12 @@
       "appliedMitigations": [
         "CM1",
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.290Z"
+      }
     },
     {
       "riskId": "R15-40",
@@ -31168,7 +32676,12 @@
         "CM1",
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.294Z"
+      }
     },
     {
       "riskId": "R17",
@@ -31182,7 +32695,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.298Z"
+      }
     },
     {
       "riskId": "R17-3",
@@ -31197,7 +32715,12 @@
       "appliedMitigations": [
         "C15",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.302Z"
+      }
     },
     {
       "riskId": "R17-3-10",
@@ -31212,7 +32735,12 @@
       "appliedMitigations": [
         "C15",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.306Z"
+      }
     },
     {
       "riskId": "R17-3-11",
@@ -31227,7 +32755,12 @@
       "appliedMitigations": [
         "C15",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.310Z"
+      }
     },
     {
       "riskId": "R17-3-32",
@@ -31255,7 +32788,12 @@
         "C15",
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.314Z"
+      }
     },
     {
       "riskId": "R2-16",
@@ -31271,7 +32809,12 @@
         "CM5",
         "CM15",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.318Z"
+      }
     },
     {
       "riskId": "R2-16-32",
@@ -31299,7 +32842,12 @@
       "appliedMitigations": [
         "CM16",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.322Z"
+      }
     },
     {
       "riskId": "R2-25-32",
@@ -31326,7 +32874,12 @@
       "appliedMitigations": [
         "C32",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.326Z"
+      }
     },
     {
       "riskId": "R2-29-32",
@@ -31353,7 +32906,12 @@
       "appliedMitigations": [
         "CM2",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.330Z"
+      }
     },
     {
       "riskId": "R2-3-10",
@@ -31368,7 +32926,12 @@
       "appliedMitigations": [
         "CM2",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.334Z"
+      }
     },
     {
       "riskId": "R2-3-11",
@@ -31383,7 +32946,12 @@
       "appliedMitigations": [
         "CM2",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.338Z"
+      }
     },
     {
       "riskId": "R2-3-32",
@@ -31410,7 +32978,12 @@
       "appliedMitigations": [
         "CM20",
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.342Z"
+      }
     },
     {
       "riskId": "R2-40",
@@ -31426,7 +32999,12 @@
         "CM20",
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.346Z"
+      }
     },
     {
       "riskId": "R2-5",
@@ -31441,7 +33019,12 @@
       "appliedMitigations": [
         "CM11",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.350Z"
+      }
     },
     {
       "riskId": "R2-5-32",
@@ -31468,7 +33051,12 @@
       "appliedMitigations": [
         "CM10",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.354Z"
+      }
     },
     {
       "riskId": "R2-7",
@@ -31483,7 +33071,12 @@
       "appliedMitigations": [
         "CM11",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.358Z"
+      }
     },
     {
       "riskId": "R2-7-19-18",
@@ -31499,7 +33092,12 @@
         "CM11",
         "CM12",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.362Z"
+      }
     },
     {
       "riskId": "R2-7-19-18-10",
@@ -31515,7 +33113,12 @@
         "CM11",
         "CM12",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.366Z"
+      }
     },
     {
       "riskId": "R2-7-19-18-11",
@@ -31531,7 +33134,12 @@
         "CM11",
         "CM12",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.370Z"
+      }
     },
     {
       "riskId": "R2-7-19-18-32",
@@ -31547,7 +33155,12 @@
         "CM11",
         "CM12",
         "CM20"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.374Z"
+      }
     },
     {
       "riskId": "R2-7-32",
@@ -31573,7 +33186,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.378Z"
+      }
     },
     {
       "riskId": "R20-18-10",
@@ -31587,7 +33205,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.382Z"
+      }
     },
     {
       "riskId": "R20-18-11",
@@ -31601,7 +33224,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.386Z"
+      }
     },
     {
       "riskId": "R20-18-32",
@@ -31615,7 +33243,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.390Z"
+      }
     },
     {
       "riskId": "R21-23",
@@ -31630,7 +33263,12 @@
       "appliedMitigations": [
         "CM7",
         "A14"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.394Z"
+      }
     },
     {
       "riskId": "R21-23-32",
@@ -31657,7 +33295,12 @@
       "appliedMitigations": [
         "A14",
         "Planned persistent-storage confidentiality and protected keys - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.398Z"
+      }
     },
     {
       "riskId": "R21-24-32",
@@ -31672,7 +33315,12 @@
       "appliedMitigations": [
         "A14",
         "Planned persistent-storage confidentiality and protected keys - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.402Z"
+      }
     },
     {
       "riskId": "R21-26",
@@ -31687,7 +33335,12 @@
       "appliedMitigations": [
         "CM8",
         "A14"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.406Z"
+      }
     },
     {
       "riskId": "R21-26-32",
@@ -31714,7 +33367,12 @@
       "appliedMitigations": [
         "CM21",
         "A14"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.410Z"
+      }
     },
     {
       "riskId": "R22-23",
@@ -31729,7 +33387,12 @@
       "appliedMitigations": [
         "CM7",
         "Planned IP extraction protection and distribution controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.414Z"
+      }
     },
     {
       "riskId": "R22-23-32",
@@ -31744,7 +33407,12 @@
       "appliedMitigations": [
         "CM7",
         "Planned IP extraction protection and distribution controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.418Z"
+      }
     },
     {
       "riskId": "R22-24",
@@ -31759,7 +33427,12 @@
       "appliedMitigations": [
         "Planned IP extraction protection and distribution controls - verification pending",
         "Planned persistent-storage confidentiality and protected keys - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.422Z"
+      }
     },
     {
       "riskId": "R22-24-32",
@@ -31774,7 +33447,12 @@
       "appliedMitigations": [
         "Planned IP extraction protection and distribution controls - verification pending",
         "Planned persistent-storage confidentiality and protected keys - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.426Z"
+      }
     },
     {
       "riskId": "R22-26",
@@ -31789,7 +33467,12 @@
       "appliedMitigations": [
         "CM8",
         "Planned IP extraction protection and distribution controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.430Z"
+      }
     },
     {
       "riskId": "R22-26-32",
@@ -31804,7 +33487,12 @@
       "appliedMitigations": [
         "CM8",
         "Planned IP extraction protection and distribution controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.434Z"
+      }
     },
     {
       "riskId": "R22-39",
@@ -31819,7 +33507,12 @@
       "appliedMitigations": [
         "CM21",
         "Planned IP extraction protection and distribution controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.438Z"
+      }
     },
     {
       "riskId": "R27-14",
@@ -31833,7 +33526,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned local-network continuity and independent fallback - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.442Z"
+      }
     },
     {
       "riskId": "R27-16",
@@ -31848,7 +33546,12 @@
       "appliedMitigations": [
         "CM5",
         "CM15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.446Z"
+      }
     },
     {
       "riskId": "R27-16-32",
@@ -31874,7 +33577,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM16"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.450Z"
+      }
     },
     {
       "riskId": "R27-25-32",
@@ -31899,7 +33607,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C32"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.454Z"
+      }
     },
     {
       "riskId": "R27-29-32",
@@ -31924,7 +33637,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.458Z"
+      }
     },
     {
       "riskId": "R27-3-10",
@@ -31938,7 +33656,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.462Z"
+      }
     },
     {
       "riskId": "R27-3-11",
@@ -31952,7 +33675,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.466Z"
+      }
     },
     {
       "riskId": "R27-3-32",
@@ -31977,7 +33705,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.470Z"
+      }
     },
     {
       "riskId": "R27-40",
@@ -31992,7 +33725,12 @@
       "appliedMitigations": [
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.474Z"
+      }
     },
     {
       "riskId": "R27-5",
@@ -32006,7 +33744,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.478Z"
+      }
     },
     {
       "riskId": "R27-5-32",
@@ -32031,7 +33774,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM10"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.482Z"
+      }
     },
     {
       "riskId": "R27-7",
@@ -32045,7 +33793,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.486Z"
+      }
     },
     {
       "riskId": "R27-7-19-18",
@@ -32060,7 +33813,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.490Z"
+      }
     },
     {
       "riskId": "R27-7-19-18-10",
@@ -32075,7 +33833,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.494Z"
+      }
     },
     {
       "riskId": "R27-7-19-18-11",
@@ -32090,7 +33853,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.498Z"
+      }
     },
     {
       "riskId": "R27-7-19-18-32",
@@ -32105,7 +33873,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.502Z"
+      }
     },
     {
       "riskId": "R27-7-32",
@@ -32130,7 +33903,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C17"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.506Z"
+      }
     },
     {
       "riskId": "R31",
@@ -32144,7 +33922,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM1"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.510Z"
+      }
     },
     {
       "riskId": "R33",
@@ -32158,7 +33941,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned confidential-data flow inventory and recipient controls - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.514Z"
+      }
     },
     {
       "riskId": "R34-5",
@@ -32172,7 +33960,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.518Z"
+      }
     },
     {
       "riskId": "R34-5-32",
@@ -32197,7 +33990,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM10"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.522Z"
+      }
     },
     {
       "riskId": "R35",
@@ -32211,7 +34009,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned external-link continuity and safe local operation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.526Z"
+      }
     },
     {
       "riskId": "R36-5",
@@ -32225,7 +34028,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.530Z"
+      }
     },
     {
       "riskId": "R36-5-32",
@@ -32250,7 +34058,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.534Z"
+      }
     },
     {
       "riskId": "R36-7-19-18",
@@ -32265,7 +34078,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.538Z"
+      }
     },
     {
       "riskId": "R36-7-19-18-10",
@@ -32280,7 +34098,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.542Z"
+      }
     },
     {
       "riskId": "R36-7-19-18-11",
@@ -32295,7 +34118,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.546Z"
+      }
     },
     {
       "riskId": "R36-7-19-18-32",
@@ -32310,7 +34138,12 @@
       "appliedMitigations": [
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.550Z"
+      }
     },
     {
       "riskId": "R36-7-32",
@@ -32335,7 +34168,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "A17"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.554Z"
+      }
     },
     {
       "riskId": "R38",
@@ -32349,7 +34187,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "A18"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.558Z"
+      }
     },
     {
       "riskId": "R41",
@@ -32363,7 +34206,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "C17"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.562Z"
+      }
     },
     {
       "riskId": "R45",
@@ -32375,7 +34223,12 @@
       "treatmentRationale": "",
       "appliedMitigations": [
         "CM39"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.566Z"
+      }
     },
     {
       "riskId": "R8",
@@ -32389,7 +34242,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "Planned operator safeguards for wireless outages - agreement and verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.570Z"
+      }
     },
     {
       "riskId": "R9",
@@ -32403,7 +34261,12 @@
       "reviewBy": "2026-10-30",
       "appliedMitigations": [
         "CM1"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.574Z"
+      }
     },
     {
       "riskId": "R9-16",
@@ -32419,7 +34282,12 @@
         "CM1",
         "CM5",
         "CM15"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.578Z"
+      }
     },
     {
       "riskId": "R9-16-32",
@@ -32447,7 +34315,12 @@
       "appliedMitigations": [
         "CM1",
         "CM16"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.582Z"
+      }
     },
     {
       "riskId": "R9-25-32",
@@ -32474,7 +34347,12 @@
       "appliedMitigations": [
         "C32",
         "CM1"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.586Z"
+      }
     },
     {
       "riskId": "R9-29-32",
@@ -32501,7 +34379,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.590Z"
+      }
     },
     {
       "riskId": "R9-3-10",
@@ -32516,7 +34399,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.594Z"
+      }
     },
     {
       "riskId": "R9-3-11",
@@ -32531,7 +34419,12 @@
       "appliedMitigations": [
         "CM1",
         "CM2"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.598Z"
+      }
     },
     {
       "riskId": "R9-3-32",
@@ -32558,7 +34451,12 @@
       "appliedMitigations": [
         "CM1",
         "Planned denial-of-service resilience and resource isolation - verification pending"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.602Z"
+      }
     },
     {
       "riskId": "R9-40",
@@ -32574,7 +34472,12 @@
         "CM1",
         "A46",
         "A47"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.606Z"
+      }
     },
     {
       "riskId": "R9-7",
@@ -32589,7 +34492,12 @@
       "appliedMitigations": [
         "CM1",
         "CM11"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.610Z"
+      }
     },
     {
       "riskId": "R9-7-19-18",
@@ -32605,7 +34513,12 @@
         "CM1",
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.614Z"
+      }
     },
     {
       "riskId": "R9-7-19-18-10",
@@ -32621,7 +34534,12 @@
         "CM1",
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.618Z"
+      }
     },
     {
       "riskId": "R9-7-19-18-11",
@@ -32637,7 +34555,12 @@
         "CM1",
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.622Z"
+      }
     },
     {
       "riskId": "R9-7-19-18-32",
@@ -32653,7 +34576,12 @@
         "CM1",
         "CM11",
         "CM12"
-      ]
+      ],
+      "provenance": {
+        "kind": "human",
+        "label": "Alice Example",
+        "at": "2026-10-26T10:00:00.626Z"
+      }
     },
     {
       "riskId": "R9-7-32",
@@ -32756,6 +34684,6 @@
   "revision": {
     "id": "revision-1",
     "number": 1,
-    "closedAt": "2026-10-26T16:34:43.651Z"
+    "closedAt": "2026-10-26T10:00:00.644Z"
   }
 }

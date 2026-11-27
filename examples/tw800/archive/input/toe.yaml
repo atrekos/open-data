@@ -172,3 +172,4 @@ interfaces:
     name: Physical service and status interfaces
     sort: 6
 name: Substation Cellular Router (TW800 Series)
+supportDuration: 5 years

@@ -2,12 +2,12 @@
 
 This folder is one complete assessment export, put here so that you can read it, diff it and feed it to your own tooling
 before you give anyone your e-mail address. The product is fictional: Substation Cellular Router (TW800 Series), assessed by a fictional organisation.
-It is a **completed and approved** assessment, exported by the product's own export (archive layout 5, engine 0.5.3).
+It is a **completed and approved** assessment, exported by the product's own export (archive layout 11, engine 0.14.0).
 
 ## Who it is for, and what it claims
 
 For an engineer or compliance lead who wants to test the claim that an assessment is computed, traceable and open to checking:
-why this risk level, and which fact about the product produced it. It shows 61 answers, 31
+why this risk level, and which fact about the product produced it. It shows 59 answers, 31
 assignments of measures, 160 computed risks and 121 recorded treatment rows.
 
 It does **not** claim that the product is certified, that it conforms to a regulation or a standard, that its catalogue is
@@ -77,7 +77,7 @@ database generates, the times, and the rendered files differ.
 
 ## Produced against
 
-See `VERSIONS.json`: engine 0.5.3, archive layout 5, input hash `7bda1bf4aa5a0c9e`, model 1.0.
+See `VERSIONS.json`: engine 0.14.0, archive layout 11, input hash `2df9deae04935947`, model 1.0.
 Pinned catalogue and framework versions:
 
 - Model Version: 1.0
@@ -86,6 +86,6 @@ Pinned catalogue and framework versions:
 - Attack Steps Catalog Version: 1.0
 - Assumptions Catalog Version: 1.0
 - Countermeasures Catalog Version: 1.0
-- Cyber Resilience Act (Regulation (EU) 2024/2847): Annex I Part I, Annex I Part II, Annex II: 1.0
+- Cyber Resilience Act (Regulation (EU) 2024/2847): Annex I Part I, Annex I Part II, Annex II: 1.1
 - ISA/IEC 62443-4-2: 1.0
 - Radio Equipment Directive 2014/53/EU, Article 3(3)(d), (e): EN 18031-1, -2: 1.0

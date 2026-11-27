@@ -4,9 +4,9 @@
 
 | Folder | What it holds |
 |---|---|
-| `input/` | What was entered: answers, mitigations, treatments, quality acceptances, the TOE, and the catalog and model snapshots this assessment is pinned to. YAML files are meant to be read and edited; the `.json` snapshots are hashed inputs. |
+| `input/` | What was entered: answers, mitigations, treatments, quality acceptances, the TOE, the framework sign-offs when there are any, and the catalog and model snapshots this assessment is pinned to. YAML files are meant to be read and edited; the `.json` snapshots are hashed inputs. A row may also state `writtenAt`, when it was recorded; that time is not part of the input hash. |
 | `output/` | What the engine produced: the reports, the traceability workbook, and `engine-result.json`. **Regenerated, not hand-edited** — an edit here would disagree with `input/` and with the manifest. |
-| `assets/` | Every binary attachment, referenced from `input/toe.yaml`. |
+| `assets/` | Every binary attachment, referenced from `input/toe.yaml`, which also says who added each one (a name, never an identifier) or that it was added before that was recorded. |
 | `manifest.json` | A SHA-256 for every file, the engine version, the input hash and the pinned versions. |
 | `provenance.json` | Internal identifiers. Nothing else in the archive contains them; delete it and the rest still stands. |
 

@@ -2008,48 +2008,6 @@
       "sort": 70
     },
     {
-      "code": "QA20",
-      "text": "What is the product's expected lifetime?",
-      "indentation": 0,
-      "isQuestion": true,
-      "a1Options": [
-        "0 - 5 years",
-        "5 - 10 years",
-        "10 - 20 years",
-        "20+ years"
-      ],
-      "a2Config": {},
-      "infoTexts": {
-        "0 - 5 years": "",
-        "5 - 10 years": "",
-        "10 - 20 years": "",
-        "20+ years": ""
-      },
-      "inactiveOn": [],
-      "sort": 71
-    },
-    {
-      "code": "QA21",
-      "text": "What is the product's planned support duration?",
-      "indentation": 0,
-      "isQuestion": true,
-      "a1Options": [
-        "0 - 5 years",
-        "5 - 10 years",
-        "10 - 20 years",
-        "20+ years"
-      ],
-      "a2Config": {},
-      "infoTexts": {
-        "0 - 5 years": "",
-        "5 - 10 years": "",
-        "10 - 20 years": "",
-        "20+ years": ""
-      },
-      "inactiveOn": [],
-      "sort": 72
-    },
-    {
       "code": "HVH",
       "text": "Vulnerability handling (CRA Annex I Part II)",
       "indentation": 0,
@@ -2058,7 +2016,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 73
+      "sort": 71
     },
     {
       "code": "QVH1",
@@ -2072,7 +2030,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 74,
+      "sort": 72,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2092,7 +2050,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 75,
+      "sort": 73,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2116,7 +2074,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 76,
+      "sort": 74,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2136,7 +2094,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 77,
+      "sort": 75,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2167,7 +2125,7 @@
       },
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 78,
+      "sort": 76,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2187,7 +2145,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 79,
+      "sort": 77,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2207,7 +2165,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 80,
+      "sort": 78,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2227,7 +2185,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 81,
+      "sort": 79,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2251,7 +2209,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 82,
+      "sort": 80,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2271,7 +2229,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 83,
+      "sort": 81,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2291,7 +2249,7 @@
       "a2Config": {},
       "infoTexts": {},
       "inactiveOn": [],
-      "sort": 84,
+      "sort": 82,
       "frameworkControlIds": [
         {
           "catalogId": "cra",
@@ -2325,7 +2283,7 @@
         "Yes": "The committed period is cross-checked against the assessment’s documented support duration."
       },
       "inactiveOn": [],
-      "sort": 85,
+      "sort": 83,
       "frameworkControlIds": [
         {
           "catalogId": "cra",

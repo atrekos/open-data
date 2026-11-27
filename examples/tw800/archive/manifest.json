@@ -1,8 +1,8 @@
 {
-  "archiveSchemaVersion": 5,
-  "engineVersion": "0.5.3",
-  "inputHash": "7bda1bf4aa5a0c9e",
-  "exportedAt": "2026-10-26T16:34:50.796Z",
+  "archiveSchemaVersion": 11,
+  "engineVersion": "0.14.0",
+  "inputHash": "2df9deae04935947",
+  "exportedAt": "2026-11-26T16:50:51.515Z",
   "pinnedVersions": [
     {
       "label": "Model Version",
@@ -30,7 +30,7 @@
     },
     {
       "label": "Cyber Resilience Act (Regulation (EU) 2024/2847): Annex I Part I, Annex I Part II, Annex II",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "label": "ISA/IEC 62443-4-2",
@@ -42,12 +42,12 @@
     }
   ],
   "evidenceStatus": "approved",
-  "approvedAt": "2026-10-26T16:34:43.651Z",
+  "approvedAt": "2026-10-26T10:00:00.644Z",
   "files": [
     {
       "path": "input/answers.yaml",
-      "sha256": "5b4b5e9485874daa02413c26bb7ff39269f9c0d7a6b914e875991c7fbea61361",
-      "bytes": 8284
+      "sha256": "17a26c68f7455ff6af0287335567fbff6b195fcbd28ae0f3d9888abab8c69769",
+      "bytes": 10436
     },
     {
       "path": "input/catalogs/assumptions.json",
@@ -71,8 +71,8 @@
     },
     {
       "path": "input/catalogs/questions.json",
-      "sha256": "3eb51e2d22b4087533f420124de72f1b6c331921c2d8fa30779e0e082665d228",
-      "bytes": 98913
+      "sha256": "28b9188880b812acf057c90e8bb31becb26d7af1e31f705c7b6218e0f38f1059",
+      "bytes": 97974
     },
     {
       "path": "input/condition-handovers.yaml",
@@ -81,13 +81,13 @@
     },
     {
       "path": "input/frameworks.json",
-      "sha256": "9e60404324dfe741e590ec216ac6e623406edd0ad1f91abdf6f826999c059a78",
-      "bytes": 145399
+      "sha256": "c10ebade7a8c0396080ef36b5aa192253b45889b92bacb35fd3265adc0d8217d",
+      "bytes": 145451
     },
     {
       "path": "input/mitigations.yaml",
-      "sha256": "98477736752b009dea84fe5363412aa61cbd49b18e29a32ec42c883c3ee9923f",
-      "bytes": 3571
+      "sha256": "aa6e7db45bd314c58924c5842301bdecf4dd159cda8b160ef07d72242ec888eb",
+      "bytes": 3711
     },
     {
       "path": "input/model.json",
@@ -96,13 +96,13 @@
     },
     {
       "path": "input/qi-acceptances.yaml",
-      "sha256": "667f0c23afee3cb0af1f22f4b2edc1253024e4e49812252b4b9fb8a310495399",
-      "bytes": 191
+      "sha256": "4561db9da41930478d2b5f595525d6c78429c37e9a007725bd30700aadacdb51",
+      "bytes": 388
     },
     {
       "path": "input/toe.yaml",
-      "sha256": "4b6a284adb5db21449d4f4cad88269c8b081b183f7f1eb2bedbf5fc9a02bb398",
-      "bytes": 13818
+      "sha256": "fd995e47494d5d0d15863bfbcf1405f2ce3ed86dedf9833ffad0253a4aeb198c",
+      "bytes": 13843
     },
     {
       "path": "input/tracing.yaml",
@@ -111,8 +111,8 @@
     },
     {
       "path": "input/treatments.yaml",
-      "sha256": "1d810bf79818a57f39b942120a6434231cc378e313c212499a6e733c36ef73d0",
-      "bytes": 72828
+      "sha256": "78a84d1fdbf19b55f669574977696b23200f38dafaf85dd648a17542c1371a50",
+      "bytes": 81986
     },
     {
       "path": "LICENSE-CATALOG.md",
@@ -121,53 +121,53 @@
     },
     {
       "path": "output/engine-result.json",
-      "sha256": "de0463f2c68987a29512fc6888a585c3a8b7b4f47e84e6dcd32d29039704c4f6",
-      "bytes": 921289
+      "sha256": "69e4aaf9e69073e06cfc811e91d5658d55788d9314c397965e9b52fd9d7cd2b1",
+      "bytes": 984275
     },
     {
       "path": "output/reports/assessment-report.pdf",
-      "sha256": "b0f152e949571960745be1e6128c66388a7dffa32eaec9650c3774895789d2de",
-      "bytes": 2189857
+      "sha256": "7a6b461ccfa94ac40bd4c635b815754004ad3c5cf7b8a97b22184c8129d22c95",
+      "bytes": 2692797
     },
     {
       "path": "output/reports/external/cra.pdf",
-      "sha256": "88952a50df16c13e30fbe67a972056a5f3c54a9f7f70ef7e37dba012a0e3be2c",
-      "bytes": 357121
+      "sha256": "0073e504af44958ed0e9c0e994f97165a106b2197c33c1b0438c6bde65889c75",
+      "bytes": 395707
     },
     {
       "path": "output/reports/external/iec-62443-4-2.pdf",
-      "sha256": "0581f056803357075f13a1f0c5b8137c6d3df235b75cdef967ab9d6cc615045c",
-      "bytes": 1462838
+      "sha256": "c2c437e33cc01273ea8a597a27dae2cb501a30216cc411d7900bbc2e89ed03f8",
+      "bytes": 1582140
     },
     {
       "path": "output/reports/external/red.pdf",
-      "sha256": "d7e9b4ed4cd920bad14651f3c4fa1a77a07d36f88d61b06e84b0af47888f5d99",
-      "bytes": 1048859
+      "sha256": "20c1db1c0ecd6323f968bf708f91fec47149e7302451c0fcdcc6f75c8464ff50",
+      "bytes": 1152691
     },
     {
       "path": "output/reports/result-summary.pdf",
-      "sha256": "519fb48b557e2515ac749b0f8b412c6e3bd66fd6e30466092ae7c5ed8cc8e110",
-      "bytes": 199225
+      "sha256": "b8fb470245f07fdc6760c612704c5d70ee718270e83ae9707d5b9cb7410a1bd1",
+      "bytes": 200300
     },
     {
       "path": "output/traceability.xlsx",
-      "sha256": "ad969b7fcd093902862da441a631ee0c8d5352e208dcb39f95f3b90b8adf35db",
-      "bytes": 132985
+      "sha256": "0b17600ff22f7967151be86b81d8fb45773d0df58e5701806e80e26d8195b21f",
+      "bytes": 135232
     },
     {
       "path": "provenance.json",
-      "sha256": "798dcce75bbeb9e7f84eb190593cb409964eda5c27cb0c4aaa6da65439fc0dba",
-      "bytes": 2937
+      "sha256": "54c4f6a8f28d0bf421428040e92f389e44588a79b187179a3fad8caf6a2bf3e0",
+      "bytes": 3177
     },
     {
       "path": "README.md",
-      "sha256": "5c9a0b33822ffe0ac7edc5f339ec5b664e2f218105648894299cdcbf6492164e",
-      "bytes": 4070
+      "sha256": "05ff9e38c8673d524d61e4d5e161553e34a2db3e6cbd3d54449b1e0a384b17dc",
+      "bytes": 4323
     },
     {
       "path": "regenerate.mjs",
-      "sha256": "df2cded2b91ac4a9d813f8db112ff1188a5837c8b87f562df0c13131879bef4d",
-      "bytes": 36693
+      "sha256": "b47c67040580145b0f8905cb43eb4df2a61188a0508738009eb5001305b7ef00",
+      "bytes": 36707
     }
   ]
 }

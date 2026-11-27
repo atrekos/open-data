@@ -3,7 +3,7 @@
     {
       "id": "cra",
       "name": "Cyber Resilience Act (Regulation (EU) 2024/2847): Annex I Part I, Annex I Part II, Annex II",
-      "version": "1.0",
+      "version": "1.1",
       "asOf": "2026-09-26",
       "kind": "Regulation",
       "licence": "EU law; free to reproduce.",
@@ -448,7 +448,8 @@
       "controlId": "II-8",
       "title": "<the type of technical security support offered by the manufacturer and until when it will be provided, at the very least until when users can expect to receive security updates>",
       "parentId": "annex-ii",
-      "basis": "questions"
+      "basis": "documentation",
+      "documentationSource": "supportDuration"
     },
     {
       "catalogId": "cra",

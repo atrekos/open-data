@@ -1,6 +1,15 @@
-- acceptedCount: 1
+- acceptedBy:
+    - ACME Security
+  acceptedCount: 1
+  owner: Alice
   qiCode: QI-12
   rationale: Still in design phase. Tracing in next revision.
-- acceptedCount: 1
+  writtenAt: 2026-10-26T10:00:00.630Z
+- acceptedBy:
+    - ACME Security
+  acceptedCount: 1
+  owner: Alice
   qiCode: QI-17
   rationale: Conditional that mitigations are implemented.
+  reviewBy: 2026-10-30
+  writtenAt: 2026-10-26T10:00:00.634Z

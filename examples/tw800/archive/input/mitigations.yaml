@@ -2,7 +2,8 @@
   catalogCodes: []
   comment: "{CPlanned local-network continuity and independent fallback - verification pending:Basic}"
   inline:
-    - name: Planned local-network continuity and independent fallback - verification pending
+    - key: inline-1
+      name: Planned local-network continuity and independent fallback - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS15
@@ -34,7 +35,8 @@
   catalogCodes: []
   comment: "{CPlanned IP extraction protection and distribution controls - verification pending:Basic}"
   inline:
-    - name: Planned IP extraction protection and distribution controls - verification pending
+    - key: inline-2
+      name: Planned IP extraction protection and distribution controls - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS23
@@ -45,7 +47,8 @@
   catalogCodes: []
   comment: "{CPlanned persistent-storage confidentiality and protected keys - verification pending:Basic}"
   inline:
-    - name: Planned persistent-storage confidentiality and protected keys - verification pending
+    - key: inline-3
+      name: Planned persistent-storage confidentiality and protected keys - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS25
@@ -76,14 +79,16 @@
   catalogCodes: []
   comment: "{CPlanned confidential-data flow inventory and recipient controls - verification pending:Basic}"
   inline:
-    - name: Planned confidential-data flow inventory and recipient controls - verification pending
+    - key: inline-4
+      name: Planned confidential-data flow inventory and recipient controls - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS35
   catalogCodes: []
   comment: "{CPlanned external-link continuity and safe local operation - verification pending:Basic}"
   inline:
-    - name: Planned external-link continuity and safe local operation - verification pending
+    - key: inline-5
+      name: Planned external-link continuity and safe local operation - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS36
@@ -106,7 +111,8 @@
   catalogCodes: []
   comment: "{CPlanned denial-of-service resilience and resource isolation - verification pending:Basic}"
   inline:
-    - name: Planned denial-of-service resilience and resource isolation - verification pending
+    - key: inline-6
+      name: Planned denial-of-service resilience and resource isolation - verification pending
       rapClass: Basic
       type: C
 - attackStepCode: AS40
@@ -138,7 +144,8 @@
   catalogCodes: []
   comment: "{APlanned operator safeguards for wireless outages - agreement and verification pending@operator:Basic}"
   inline:
-    - name: Planned operator safeguards for wireless outages - agreement and verification pending
+    - key: inline-7
+      name: Planned operator safeguards for wireless outages - agreement and verification pending
       rapClass: Basic
       stakeholder: operator
       type: A

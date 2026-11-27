@@ -50,7 +50,7 @@ import { fileURLToPath } from 'node:url';
 import process from 'node:process';
 
 /** The archive schemas this script understands: 6 added the attachments' provenance in `input/toe.yaml`, which it does not read (#2149 M1). */
-const SUPPORTED_SCHEMA_VERSIONS = [5, 6, 7];
+const SUPPORTED_SCHEMA_VERSIONS = [5, 6, 7, 8, 9, 10, 11];
 const NEWEST_SCHEMA_VERSION = Math.max(...SUPPORTED_SCHEMA_VERSIONS);
 
 /**
