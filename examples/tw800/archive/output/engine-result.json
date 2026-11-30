@@ -1,13 +1,13 @@
 {
-  "version": "1.9",
-  "generatedAt": "2026-10-26T10:00:00.641Z",
+  "version": "1.10",
+  "generatedAt": "2026-10-26T10:00:00.765Z",
   "assessment": {
     "toeName": "Substation Cellular Router (TW800 Series)",
     "docMeta": {
       "toeName": "Substation Cellular Router (TW800 Series)",
       "description": "Industrial 4G LTE cellular router designed for energy sector substation automation. Supports all LTE bands including 450 MHz (B31/B72), Dual SIM with auto-fallback, TPM 2.0, and IPv4/IPv6 dual-stack. Features OpenVPN and IPSec VPN, dual APN for traffic separation, and integrated firewall. DIN-rail metal housing, 12–48 V DC input, high EMC immunity per EN 61000-4. Managed centrally via Smart EMS with zero-touch provisioning.",
       "supportDuration": "5 years",
-      "generatedAt": "2026-10-26T10:00:00.641Z"
+      "generatedAt": "2026-10-26T10:00:00.765Z"
     },
     "answerRationales": [
       {
@@ -19493,12 +19493,12 @@
       "acceptance": {
         "by": "user-example-alice",
         "byName": "Alice Example",
-        "at": "2026-10-26T10:00:00.630Z",
+        "at": "2026-10-26T10:00:00.752Z",
         "owner": "Alice",
         "provenance": {
           "kind": "human",
           "label": "Alice Example",
-          "at": "2026-10-26T10:00:00.630Z"
+          "at": "2026-10-26T10:00:00.752Z"
         }
       }
     },
@@ -19549,13 +19549,13 @@
       "acceptance": {
         "by": "user-example-alice",
         "byName": "Alice Example",
-        "at": "2026-10-26T10:00:00.634Z",
+        "at": "2026-10-26T10:00:00.757Z",
         "owner": "Alice",
         "reviewBy": "2026-10-30",
         "provenance": {
           "kind": "human",
           "label": "Alice Example",
-          "at": "2026-10-26T10:00:00.634Z"
+          "at": "2026-10-26T10:00:00.757Z"
         }
       }
     },
@@ -19563,6 +19563,20 @@
       "code": "QI-24",
       "severity": "warning",
       "message": "The Accept threshold has no recorded basis. Record the methodology or policy it follows and why this level follows from it.",
+      "stakeholders": [],
+      "acceptance": null
+    },
+    {
+      "code": "QI-29",
+      "severity": "warning",
+      "message": "The product security context is incomplete: persons category, physical access category, communication access category, essential functions not recorded",
+      "stakeholders": [],
+      "acceptance": null
+    },
+    {
+      "code": "QI-30",
+      "severity": "warning",
+      "message": "The threat model coverage has rows neither documented nor marked not applicable: flows, boundaries, protocols, actors, weaknesses",
       "stakeholders": [],
       "acceptance": null
     }
@@ -19590,7 +19604,7 @@
       },
       "qiSummary": {
         "errors": 0,
-        "warnings": 3,
+        "warnings": 5,
         "info": 8
       }
     },
@@ -31754,7 +31768,7 @@
       }
     ]
   },
-  "engineVersion": "0.14.0",
+  "engineVersion": "0.15.4",
   "treatments": [
     {
       "riskId": "R12-16",
@@ -31773,7 +31787,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.146Z"
+        "at": "2026-10-26T10:00:00.147Z"
       }
     },
     {
@@ -31783,6 +31797,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM5",
         "CM15"
@@ -31804,7 +31819,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.150Z"
+        "at": "2026-10-26T10:00:00.152Z"
       }
     },
     {
@@ -31814,6 +31829,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM16"
       ]
@@ -31834,7 +31850,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.154Z"
+        "at": "2026-10-26T10:00:00.157Z"
       }
     },
     {
@@ -31844,6 +31860,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32"
       ]
@@ -31864,7 +31881,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.158Z"
+        "at": "2026-10-26T10:00:00.162Z"
       }
     },
     {
@@ -31883,7 +31900,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.162Z"
+        "at": "2026-10-26T10:00:00.167Z"
       }
     },
     {
@@ -31902,7 +31919,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.166Z"
+        "at": "2026-10-26T10:00:00.172Z"
       }
     },
     {
@@ -31912,6 +31929,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM2"
       ]
@@ -31932,7 +31950,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.170Z"
+        "at": "2026-10-26T10:00:00.177Z"
       }
     },
     {
@@ -31952,7 +31970,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.174Z"
+        "at": "2026-10-26T10:00:00.182Z"
       }
     },
     {
@@ -31971,7 +31989,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.178Z"
+        "at": "2026-10-26T10:00:00.187Z"
       }
     },
     {
@@ -31981,6 +31999,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -32001,7 +32020,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.182Z"
+        "at": "2026-10-26T10:00:00.192Z"
       }
     },
     {
@@ -32021,7 +32040,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.186Z"
+        "at": "2026-10-26T10:00:00.197Z"
       }
     },
     {
@@ -32041,7 +32060,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.190Z"
+        "at": "2026-10-26T10:00:00.202Z"
       }
     },
     {
@@ -32061,7 +32080,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.194Z"
+        "at": "2026-10-26T10:00:00.207Z"
       }
     },
     {
@@ -32081,7 +32100,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.198Z"
+        "at": "2026-10-26T10:00:00.212Z"
       }
     },
     {
@@ -32091,6 +32110,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -32111,7 +32131,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.202Z"
+        "at": "2026-10-26T10:00:00.217Z"
       }
     },
     {
@@ -32131,7 +32151,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.206Z"
+        "at": "2026-10-26T10:00:00.222Z"
       }
     },
     {
@@ -32141,6 +32161,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM5",
         "CM15"
@@ -32162,7 +32183,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.210Z"
+        "at": "2026-10-26T10:00:00.227Z"
       }
     },
     {
@@ -32172,6 +32193,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM16"
       ]
@@ -32192,7 +32214,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.214Z"
+        "at": "2026-10-26T10:00:00.232Z"
       }
     },
     {
@@ -32202,6 +32224,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32"
       ]
@@ -32222,7 +32245,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.218Z"
+        "at": "2026-10-26T10:00:00.237Z"
       }
     },
     {
@@ -32241,7 +32264,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.222Z"
+        "at": "2026-10-26T10:00:00.242Z"
       }
     },
     {
@@ -32260,7 +32283,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.226Z"
+        "at": "2026-10-26T10:00:00.247Z"
       }
     },
     {
@@ -32270,6 +32293,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM2"
       ]
@@ -32290,7 +32314,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.230Z"
+        "at": "2026-10-26T10:00:00.252Z"
       }
     },
     {
@@ -32310,7 +32334,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.234Z"
+        "at": "2026-10-26T10:00:00.257Z"
       }
     },
     {
@@ -32329,7 +32353,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.238Z"
+        "at": "2026-10-26T10:00:00.262Z"
       }
     },
     {
@@ -32339,6 +32363,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -32359,7 +32384,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.242Z"
+        "at": "2026-10-26T10:00:00.267Z"
       }
     },
     {
@@ -32378,7 +32403,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.246Z"
+        "at": "2026-10-26T10:00:00.272Z"
       }
     },
     {
@@ -32398,7 +32423,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.250Z"
+        "at": "2026-10-26T10:00:00.277Z"
       }
     },
     {
@@ -32418,7 +32443,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.254Z"
+        "at": "2026-10-26T10:00:00.282Z"
       }
     },
     {
@@ -32438,7 +32463,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.258Z"
+        "at": "2026-10-26T10:00:00.287Z"
       }
     },
     {
@@ -32458,7 +32483,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.262Z"
+        "at": "2026-10-26T10:00:00.292Z"
       }
     },
     {
@@ -32468,6 +32493,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -32490,7 +32516,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.266Z"
+        "at": "2026-10-26T10:00:00.297Z"
       }
     },
     {
@@ -32500,6 +32526,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM5",
@@ -32523,7 +32550,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.270Z"
+        "at": "2026-10-26T10:00:00.302Z"
       }
     },
     {
@@ -32533,6 +32560,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM16"
@@ -32555,7 +32583,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.274Z"
+        "at": "2026-10-26T10:00:00.307Z"
       }
     },
     {
@@ -32565,6 +32593,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32",
         "CM1"
@@ -32587,7 +32616,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.278Z"
+        "at": "2026-10-26T10:00:00.312Z"
       }
     },
     {
@@ -32607,7 +32636,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.282Z"
+        "at": "2026-10-26T10:00:00.317Z"
       }
     },
     {
@@ -32627,7 +32656,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.286Z"
+        "at": "2026-10-26T10:00:00.322Z"
       }
     },
     {
@@ -32637,6 +32666,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM2"
@@ -32659,7 +32689,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.290Z"
+        "at": "2026-10-26T10:00:00.327Z"
       }
     },
     {
@@ -32680,7 +32710,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.294Z"
+        "at": "2026-10-26T10:00:00.332Z"
       }
     },
     {
@@ -32699,7 +32729,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.298Z"
+        "at": "2026-10-26T10:00:00.337Z"
       }
     },
     {
@@ -32719,7 +32749,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.302Z"
+        "at": "2026-10-26T10:00:00.342Z"
       }
     },
     {
@@ -32739,7 +32769,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.306Z"
+        "at": "2026-10-26T10:00:00.347Z"
       }
     },
     {
@@ -32759,7 +32789,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.310Z"
+        "at": "2026-10-26T10:00:00.352Z"
       }
     },
     {
@@ -32769,6 +32799,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C15",
         "CM2"
@@ -32792,7 +32823,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.314Z"
+        "at": "2026-10-26T10:00:00.357Z"
       }
     },
     {
@@ -32813,7 +32844,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.318Z"
+        "at": "2026-10-26T10:00:00.362Z"
       }
     },
     {
@@ -32823,6 +32854,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM5",
         "CM15",
@@ -32846,7 +32878,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.322Z"
+        "at": "2026-10-26T10:00:00.367Z"
       }
     },
     {
@@ -32856,6 +32888,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM16",
         "CM20"
@@ -32878,7 +32911,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.326Z"
+        "at": "2026-10-26T10:00:00.372Z"
       }
     },
     {
@@ -32888,6 +32921,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32",
         "CM20"
@@ -32910,7 +32944,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.330Z"
+        "at": "2026-10-26T10:00:00.377Z"
       }
     },
     {
@@ -32930,7 +32964,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.334Z"
+        "at": "2026-10-26T10:00:00.382Z"
       }
     },
     {
@@ -32950,7 +32984,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.338Z"
+        "at": "2026-10-26T10:00:00.387Z"
       }
     },
     {
@@ -32960,6 +32994,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM2",
         "CM20"
@@ -32982,7 +33017,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.342Z"
+        "at": "2026-10-26T10:00:00.392Z"
       }
     },
     {
@@ -33003,7 +33038,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.346Z"
+        "at": "2026-10-26T10:00:00.397Z"
       }
     },
     {
@@ -33023,7 +33058,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.350Z"
+        "at": "2026-10-26T10:00:00.402Z"
       }
     },
     {
@@ -33033,6 +33068,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11",
         "CM20"
@@ -33055,7 +33091,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.354Z"
+        "at": "2026-10-26T10:00:00.407Z"
       }
     },
     {
@@ -33075,7 +33111,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.358Z"
+        "at": "2026-10-26T10:00:00.412Z"
       }
     },
     {
@@ -33096,7 +33132,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.362Z"
+        "at": "2026-10-26T10:00:00.417Z"
       }
     },
     {
@@ -33117,7 +33153,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.366Z"
+        "at": "2026-10-26T10:00:00.422Z"
       }
     },
     {
@@ -33138,7 +33174,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.370Z"
+        "at": "2026-10-26T10:00:00.427Z"
       }
     },
     {
@@ -33159,7 +33195,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.374Z"
+        "at": "2026-10-26T10:00:00.432Z"
       }
     },
     {
@@ -33169,6 +33205,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11",
         "CM20"
@@ -33190,7 +33227,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.378Z"
+        "at": "2026-10-26T10:00:00.437Z"
       }
     },
     {
@@ -33209,7 +33246,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.382Z"
+        "at": "2026-10-26T10:00:00.442Z"
       }
     },
     {
@@ -33228,7 +33265,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.386Z"
+        "at": "2026-10-26T10:00:00.447Z"
       }
     },
     {
@@ -33247,7 +33284,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.390Z"
+        "at": "2026-10-26T10:00:00.452Z"
       }
     },
     {
@@ -33267,7 +33304,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.394Z"
+        "at": "2026-10-26T10:00:00.457Z"
       }
     },
     {
@@ -33277,6 +33314,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM7",
         "A14"
@@ -33299,7 +33337,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.398Z"
+        "at": "2026-10-26T10:00:00.462Z"
       }
     },
     {
@@ -33319,7 +33357,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.402Z"
+        "at": "2026-10-26T10:00:00.467Z"
       }
     },
     {
@@ -33339,7 +33377,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.406Z"
+        "at": "2026-10-26T10:00:00.472Z"
       }
     },
     {
@@ -33349,6 +33387,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM8",
         "A14"
@@ -33371,7 +33410,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.410Z"
+        "at": "2026-10-26T10:00:00.477Z"
       }
     },
     {
@@ -33391,7 +33430,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.414Z"
+        "at": "2026-10-26T10:00:00.482Z"
       }
     },
     {
@@ -33404,6 +33443,8 @@
       "treatmentRationale": "Automatic Accept reflects the recalculated Low model threshold after removing A39; it is a conditional design-stage decision, not proof of implementation or final owner signoff. The planned authenticated-boot response must verify every executable/recovery stage and altered-code rejection. Boot integrity does not by itself prevent reading existing firmware or applications. Continue planned IP/readout mitigation: confirm IP value, identify confidential code and copies, define separate extraction protection, and test customer, insider, maintenance and resale scenarios. The Basic replacement plan claims no added RAP or damage-reduction credit; no customer-trust exclusion remains. At the internal checkpoint, review CM7 evidence and extraction-test coverage against owner-defined tolerance; missing evidence or unacceptable exposure reopens treatment. Release/deployment remains gated on validation and accountable owner review.",
       "owner": "Alice",
       "reviewBy": "2026-10-30",
+      "acceptanceBasis": "A compensating control at system or deployment level",
+      "acceptanceBasisDetail": "Planned authenticated boot that verifies every executable and recovery stage and rejects altered code (CM7), with the planned IP and readout mitigation; reviewed at the internal checkpoint.",
       "appliedMitigations": [
         "CM7",
         "Planned IP extraction protection and distribution controls - verification pending"
@@ -33411,7 +33452,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.418Z"
+        "at": "2026-10-26T10:00:00.487Z"
       }
     },
     {
@@ -33431,7 +33472,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.422Z"
+        "at": "2026-10-26T10:00:00.492Z"
       }
     },
     {
@@ -33451,7 +33492,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.426Z"
+        "at": "2026-10-26T10:00:00.497Z"
       }
     },
     {
@@ -33471,7 +33512,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.430Z"
+        "at": "2026-10-26T10:00:00.502Z"
       }
     },
     {
@@ -33484,6 +33525,8 @@
       "treatmentRationale": "Automatic Accept reflects the recalculated Low model threshold after removing A39; it is a conditional design-stage decision, not proof of implementation or final owner signoff. Verify planned production-debug closure, authorized temporary maintenance, least-privilege readout and negative tests across board, boot, reset and recovery interfaces. Continue planned IP/extraction mitigation: confirm IP value, identify remaining memory/readout routes and test hostile-customer, insider, service and resale scenarios. Closed debug interfaces do not establish protection of every persistent or volatile copy. The Basic replacement plan claims no added RAP or damage-reduction credit; no customer-trust exclusion remains. At the internal checkpoint, review CM8 evidence and remaining extraction exposure against owner-defined tolerance; missing evidence or unacceptable exposure reopens treatment. Release/deployment remains gated on validation and accountable owner review.",
       "owner": "Alice",
       "reviewBy": "2026-10-30",
+      "acceptanceBasis": "A compensating control at system or deployment level",
+      "acceptanceBasisDetail": "Planned production-debug closure with authorised temporary maintenance and least-privilege readout (CM8), with the planned IP and extraction mitigation; reviewed at the internal checkpoint.",
       "appliedMitigations": [
         "CM8",
         "Planned IP extraction protection and distribution controls - verification pending"
@@ -33491,7 +33534,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.434Z"
+        "at": "2026-10-26T10:00:00.507Z"
       }
     },
     {
@@ -33511,7 +33554,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.438Z"
+        "at": "2026-10-26T10:00:00.512Z"
       }
     },
     {
@@ -33530,7 +33573,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.442Z"
+        "at": "2026-10-26T10:00:00.517Z"
       }
     },
     {
@@ -33550,7 +33593,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.446Z"
+        "at": "2026-10-26T10:00:00.522Z"
       }
     },
     {
@@ -33560,6 +33603,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM5",
         "CM15"
@@ -33581,7 +33625,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.450Z"
+        "at": "2026-10-26T10:00:00.527Z"
       }
     },
     {
@@ -33591,6 +33635,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM16"
       ]
@@ -33611,7 +33656,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.454Z"
+        "at": "2026-10-26T10:00:00.532Z"
       }
     },
     {
@@ -33621,6 +33666,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32"
       ]
@@ -33641,7 +33687,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.458Z"
+        "at": "2026-10-26T10:00:00.537Z"
       }
     },
     {
@@ -33660,7 +33706,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.462Z"
+        "at": "2026-10-26T10:00:00.542Z"
       }
     },
     {
@@ -33679,7 +33725,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.466Z"
+        "at": "2026-10-26T10:00:00.547Z"
       }
     },
     {
@@ -33689,6 +33735,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM2"
       ]
@@ -33709,7 +33756,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.470Z"
+        "at": "2026-10-26T10:00:00.552Z"
       }
     },
     {
@@ -33729,7 +33776,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.474Z"
+        "at": "2026-10-26T10:00:00.557Z"
       }
     },
     {
@@ -33748,7 +33795,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.478Z"
+        "at": "2026-10-26T10:00:00.562Z"
       }
     },
     {
@@ -33758,6 +33805,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -33778,7 +33826,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.482Z"
+        "at": "2026-10-26T10:00:00.567Z"
       }
     },
     {
@@ -33797,7 +33845,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.486Z"
+        "at": "2026-10-26T10:00:00.572Z"
       }
     },
     {
@@ -33817,7 +33865,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.490Z"
+        "at": "2026-10-26T10:00:00.577Z"
       }
     },
     {
@@ -33837,7 +33885,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.494Z"
+        "at": "2026-10-26T10:00:00.582Z"
       }
     },
     {
@@ -33857,7 +33905,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.498Z"
+        "at": "2026-10-26T10:00:00.587Z"
       }
     },
     {
@@ -33877,7 +33925,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.502Z"
+        "at": "2026-10-26T10:00:00.592Z"
       }
     },
     {
@@ -33887,6 +33935,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -33907,7 +33956,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.506Z"
+        "at": "2026-10-26T10:00:00.597Z"
       }
     },
     {
@@ -33926,7 +33975,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.510Z"
+        "at": "2026-10-26T10:00:00.602Z"
       }
     },
     {
@@ -33945,7 +33994,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.514Z"
+        "at": "2026-10-26T10:00:00.607Z"
       }
     },
     {
@@ -33964,7 +34013,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.518Z"
+        "at": "2026-10-26T10:00:00.612Z"
       }
     },
     {
@@ -33974,6 +34023,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -33994,7 +34044,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.522Z"
+        "at": "2026-10-26T10:00:00.617Z"
       }
     },
     {
@@ -34013,7 +34063,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.526Z"
+        "at": "2026-10-26T10:00:00.622Z"
       }
     },
     {
@@ -34032,7 +34082,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.530Z"
+        "at": "2026-10-26T10:00:00.627Z"
       }
     },
     {
@@ -34042,6 +34092,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -34062,7 +34113,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.534Z"
+        "at": "2026-10-26T10:00:00.632Z"
       }
     },
     {
@@ -34082,7 +34133,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.538Z"
+        "at": "2026-10-26T10:00:00.637Z"
       }
     },
     {
@@ -34102,7 +34153,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.542Z"
+        "at": "2026-10-26T10:00:00.642Z"
       }
     },
     {
@@ -34122,7 +34173,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.546Z"
+        "at": "2026-10-26T10:00:00.647Z"
       }
     },
     {
@@ -34142,7 +34193,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.550Z"
+        "at": "2026-10-26T10:00:00.652Z"
       }
     },
     {
@@ -34152,6 +34203,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM11"
       ]
@@ -34166,13 +34218,15 @@
       "treatmentRationale": "Conditionally Accept the design-stage production-manipulation risk only as a provisional decision. By the internal review, verify certification scope where relied on, production access/provisioning controls, trusted tooling, signing-key protection and released-image integrity checks with product-specific records/tests. Certification alone does not establish unit integrity. The owner must define tolerance and explicitly approve the recalculated residual after reviewing evidence and unresolved exceptions. Missing evidence or failed integrity controls reopens treatment; release remains gated. No certification verification, implemented control or final signoff is claimed. The current rating is provisional; use the recalculated risk register.",
       "owner": "Alice",
       "reviewBy": "2026-10-30",
+      "acceptanceBasis": "A compensating control at system or deployment level",
+      "acceptanceBasisDetail": "Production access and provisioning controls, trusted tooling, signing-key protection and released-image integrity checks, to be verified at the internal review.",
       "appliedMitigations": [
         "A17"
       ],
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.554Z"
+        "at": "2026-10-26T10:00:00.657Z"
       }
     },
     {
@@ -34185,13 +34239,15 @@
       "treatmentRationale": "Conditionally Accept the design-stage supply-chain risk only as a provisional decision. By the internal review, obtain supplier qualification/provenance records, component-integrity checks, software composition/vulnerability monitoring, documented support/update obligations and exception handling. Evaluate high-risk suppliers/components and unresolved findings rather than relying on a generic process statement. The owner must define tolerance and explicitly approve the recalculated residual after reviewing evidence. Missing records or unacceptable exceptions reopen treatment; release remains gated. No supplier guarantee, agreement or final signoff is presumed. The current rating is provisional; use the recalculated risk register.",
       "owner": "Alice",
       "reviewBy": "2026-10-30",
+      "acceptanceBasis": "A compensating control at system or deployment level",
+      "acceptanceBasisDetail": "Supplier qualification and provenance records, component-integrity checks and software composition and vulnerability monitoring, to be verified at the internal review.",
       "appliedMitigations": [
         "A18"
       ],
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.558Z"
+        "at": "2026-10-26T10:00:00.662Z"
       }
     },
     {
@@ -34204,13 +34260,15 @@
       "treatmentRationale": "Conditionally Accept the design-stage volatile-memory disposal risk only as a provisional decision. By the internal review, enumerate sensitive volatile copies and auxiliary memories; define zeroization, shutdown, repair/transfer and disposal conditions; test recovery resistance under defined remanence conditions and coordinate persistent-storage sanitization. A guideline or power cycle alone is insufficient. The owner must define tolerance and explicitly approve the recalculated residual after examining test coverage and exceptions. Failed sanitization or missing evidence reopens treatment; release and reuse/disposal remain gated. No completed erasure or final signoff is claimed. The current rating is provisional; use the recalculated risk register.",
       "owner": "Alice",
       "reviewBy": "2026-10-30",
+      "acceptanceBasis": "A compensating control at system or deployment level",
+      "acceptanceBasisDetail": "Zeroization, shutdown, repair, transfer and disposal conditions for sensitive volatile copies, with recovery-resistance tests, to be verified at the internal review.",
       "appliedMitigations": [
         "C17"
       ],
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.562Z"
+        "at": "2026-10-26T10:00:00.667Z"
       }
     },
     {
@@ -34227,7 +34285,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.566Z"
+        "at": "2026-10-26T10:00:00.672Z"
       }
     },
     {
@@ -34246,7 +34304,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.570Z"
+        "at": "2026-10-26T10:00:00.677Z"
       }
     },
     {
@@ -34265,7 +34323,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.574Z"
+        "at": "2026-10-26T10:00:00.682Z"
       }
     },
     {
@@ -34286,7 +34344,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.578Z"
+        "at": "2026-10-26T10:00:00.687Z"
       }
     },
     {
@@ -34296,6 +34354,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM5",
@@ -34319,7 +34378,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.582Z"
+        "at": "2026-10-26T10:00:00.692Z"
       }
     },
     {
@@ -34329,6 +34388,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM16"
@@ -34351,7 +34411,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.586Z"
+        "at": "2026-10-26T10:00:00.697Z"
       }
     },
     {
@@ -34361,6 +34421,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "C32",
         "CM1"
@@ -34383,7 +34444,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.590Z"
+        "at": "2026-10-26T10:00:00.702Z"
       }
     },
     {
@@ -34403,7 +34464,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.594Z"
+        "at": "2026-10-26T10:00:00.707Z"
       }
     },
     {
@@ -34423,7 +34484,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.598Z"
+        "at": "2026-10-26T10:00:00.712Z"
       }
     },
     {
@@ -34433,6 +34494,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM2"
@@ -34455,7 +34517,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.602Z"
+        "at": "2026-10-26T10:00:00.717Z"
       }
     },
     {
@@ -34476,7 +34538,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.606Z"
+        "at": "2026-10-26T10:00:00.722Z"
       }
     },
     {
@@ -34496,7 +34558,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.610Z"
+        "at": "2026-10-26T10:00:00.727Z"
       }
     },
     {
@@ -34517,7 +34579,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.614Z"
+        "at": "2026-10-26T10:00:00.732Z"
       }
     },
     {
@@ -34538,7 +34600,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.618Z"
+        "at": "2026-10-26T10:00:00.737Z"
       }
     },
     {
@@ -34559,7 +34621,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.622Z"
+        "at": "2026-10-26T10:00:00.742Z"
       }
     },
     {
@@ -34580,7 +34642,7 @@
       "provenance": {
         "kind": "human",
         "label": "Alice Example",
-        "at": "2026-10-26T10:00:00.626Z"
+        "at": "2026-10-26T10:00:00.747Z"
       }
     },
     {
@@ -34590,6 +34652,7 @@
       "residualRapClass": "Beyond High",
       "residualRiskValue": "Low",
       "treatment": "accept",
+      "acceptanceBasis": "Residual risk is below the documented acceptance criterion",
       "appliedMitigations": [
         "CM1",
         "CM11"
@@ -34684,6 +34747,6 @@
   "revision": {
     "id": "revision-1",
     "number": 1,
-    "closedAt": "2026-10-26T10:00:00.644Z"
+    "closedAt": "2026-10-26T10:00:00.769Z"
   }
 }

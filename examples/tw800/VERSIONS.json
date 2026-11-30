@@ -1,9 +1,9 @@
 {
   "example": "tw800",
-  "generatedAt": "2026-11-26",
-  "engineVersion": "0.14.0",
-  "archiveSchemaVersion": 11,
-  "inputHash": "2df9deae04935947",
+  "generatedAt": "2026-11-30",
+  "engineVersion": "0.15.4",
+  "archiveSchemaVersion": 14,
+  "inputHash": "bafd7f2cbe9ab645",
   "model": {
     "version": "1.0"
   },
@@ -38,5 +38,5 @@
       "version": "1.0"
     }
   ],
-  "applicationCommit": "1af65214"
+  "applicationCommit": "ae8f304b"
 }

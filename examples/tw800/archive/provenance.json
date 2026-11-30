@@ -1,27 +1,27 @@
 {
-  "assessmentId": "asm-d844d81d-f804-4b3b-9a82-5c98dd79e582",
+  "assessmentId": "asm-1f0375fa-823a-4dce-80d9-15aa18e68dda",
   "orgId": "org-example-acme",
-  "productId": "prd-04620ec7-0546-4151-affc-08fdccd2e703",
+  "productId": "prd-6f595431-db1d-4b56-8748-f933a88a5d9a",
   "packRevisionId": "org-example-acme-pack-standard-rev-load-1.0",
   "packRevisionLabel": "1.0",
   "localKeys": {
     "organisation": "org-example-acme",
-    "asset-1": "tas-b7d165ff-b198-41ab-af78-8e3c755ff331",
-    "asset-2": "tas-31cf6c17-5f1a-45d5-8e35-4ad79d577f45",
-    "asset-3": "tas-5106840e-e2fc-47cb-a8ac-6db8a0c4591d",
-    "asset-4": "tas-a60d0648-5ccb-4231-add6-f90b614a64b7",
-    "asset-5": "tas-a7e40d64-52bb-452e-85ac-5e9729f17b60",
-    "asset-6": "tas-b0ed05f7-30e4-45ae-8098-812b6434a91b",
-    "asset-7": "tas-646cbc13-c448-466f-97c7-fcc0b59f63ce",
-    "asset-8": "tas-99552e25-1dab-4de0-9108-3c362ea3ec0e",
-    "asset-9": "tas-9fe4f66f-569c-4fd5-a8ff-d43b42a125b8",
-    "interface-1": "tif-f704c2b6-029e-4280-8855-637801af60c3",
-    "interface-2": "tif-ca5e41e0-1fe3-4896-993f-3da7f2513980",
-    "interface-3": "tif-4e699afa-99a7-490b-919b-15ead9e03991",
-    "interface-4": "tif-106c9126-65e7-40fa-9240-1224ef86510d",
-    "interface-5": "tif-44881876-0ea8-471e-a0be-5dab2cedafa8",
-    "interface-6": "tif-a6816628-5df5-40f4-94fa-ec5f22ac69fb",
-    "interface-7": "tif-58faad29-bca3-4ce3-a554-5e1a6f624671",
+    "asset-1": "tas-7d3a3931-5937-43ee-949a-ef1ae72c66e8",
+    "asset-2": "tas-23836ac1-1eb6-4cda-b089-42407d3a7a77",
+    "asset-3": "tas-43fca4e3-874d-4dda-92d9-51c465d2f656",
+    "asset-4": "tas-e0057800-c27f-4225-8fcf-db9d9e32852a",
+    "asset-5": "tas-829a63c1-060c-4fd9-b0cb-367e317a363b",
+    "asset-6": "tas-e1ac00d4-a70f-4f85-a20e-c5669496e586",
+    "asset-7": "tas-7a651fd2-57b7-41c1-b35c-bceaa6de346a",
+    "asset-8": "tas-9e5b6a1d-558a-4f22-9884-e840c91c55ab",
+    "asset-9": "tas-f1a1f003-2276-492f-82a3-c3de46ced80e",
+    "interface-1": "tif-b862e033-a283-46ed-97e0-6c39631539da",
+    "interface-2": "tif-254989fd-48ff-4068-9a22-fd0c97e336b5",
+    "interface-3": "tif-d05c836d-5643-467a-8d16-31e9a9fdfce6",
+    "interface-4": "tif-84be113d-3c8c-449e-9b8c-c553d7ec7320",
+    "interface-5": "tif-1460757b-cc5f-437a-8cdb-7819f35219ce",
+    "interface-6": "tif-304fd9e7-8e5d-46d4-ae00-acbe38fc32d7",
+    "interface-7": "tif-bb60fae8-a4cd-4a06-ba45-700c27d8356e",
     "inline-1": "inl-67d1cbb3-a59d-4fc6-9a3f-4ae86e07c8d6",
     "inline-2": "inl-7e8d500d-b9db-4fb7-8240-0683e45053f2",
     "inline-3": "inl-3d0c9628-2b4a-42db-932f-fa31c0d2c931",
@@ -29,7 +29,7 @@
     "inline-5": "inl-9cbf63ba-6c2b-4701-ab47-f6526e3793ad",
     "inline-6": "inl-337e1305-35f6-4180-a9d0-ac25e5799676",
     "inline-7": "inl-70f37196-67ca-4219-9a04-fe621e28ac29",
-    "revision-1": "rev_6558073a-c1b4-4109-963c-45ea6990b2d5"
+    "revision-1": "rev_04425848-8139-4bd4-abe5-7852ee6123d2"
   },
   "pdfsWithDatabaseId": [],
   "cloneProvenance": null,
@@ -46,21 +46,21 @@
     "approverName": "Bob Example",
     "approverRole": "assessor",
     "rationale": "Reviewed the assessor’s answers, mitigations and treatments and the computed results; approved as the example assessment.",
-    "approvedAt": "2026-10-26T10:00:00.644Z",
-    "inputHash": "2df9deae04935947"
+    "approvedAt": "2026-10-26T10:00:00.769Z",
+    "inputHash": "bafd7f2cbe9ab645"
   },
   "snapshotGenerations": [
     {
       "generation": 1,
-      "completedAt": "2026-10-26T10:00:00.644Z",
+      "completedAt": "2026-10-26T10:00:00.769Z",
       "snapshotIds": [
-        "snap-83a52a27-5a08-40bb-9470-b44af537371b",
-        "snap-6b81581a-1bfc-49e7-a4f0-53663af8b243",
-        "snap-6f760c92-980b-4559-949b-2261959c5a1d",
-        "snap-1e7f5aa7-d4ca-47f0-9015-3c02eeaac010",
-        "snap-5c681b0e-048a-4031-b7bc-c49374904656",
-        "snap-6e3312c9-3ac8-4336-ad58-9ee49551edc6",
-        "snap-91df8da1-57fd-4719-9fb9-1993d7e8903e"
+        "snap-63484c37-18a4-476f-89af-f19c90649508",
+        "snap-6e8031b5-ca95-4c23-8cac-585990dbb43f",
+        "snap-2819add9-37eb-4167-a4b6-01f148faa195",
+        "snap-8257b1a5-da28-400d-9579-a3f19fd88309",
+        "snap-d5fc8a05-8d65-4a83-9dba-729d39e267f3",
+        "snap-20588703-6514-4172-95ee-533ba005c58f",
+        "snap-708b47dc-4b29-4019-a13a-3e161a11eecb"
       ]
     }
   ]
