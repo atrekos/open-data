@@ -2,7 +2,7 @@
 
 This folder is one complete assessment export, put here so that you can read it, diff it and feed it to your own tooling
 before you give anyone your e-mail address. The product is fictional: Substation Cellular Router (TW800 Series), assessed by a fictional organisation.
-It is a **completed and approved** assessment, exported by the product's own export (archive layout 14, engine 0.15.4).
+It is a **completed and approved** assessment, exported by the product's own export (archive layout 16, engine 0.16.1).
 
 ## Who it is for, and what it claims
 
@@ -77,7 +77,7 @@ database generates, the times, and the rendered files differ.
 
 ## Produced against
 
-See `VERSIONS.json`: engine 0.15.4, archive layout 14, input hash `bafd7f2cbe9ab645`, model 1.0.
+See `VERSIONS.json`: engine 0.16.1, archive layout 16, input hash `bafd7f2cbe9ab645`, model 1.0.
 Pinned catalogue and framework versions:
 
 - Model Version: 1.0

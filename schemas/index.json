@@ -5,6 +5,54 @@
   "schemas": [
     {
       "name": "archive-manifest",
+      "version": "16",
+      "$id": "https://data.atrekos.com/schemas/archive-manifest/16.json",
+      "description": "`manifest.json` of an assessment archive: the engine version, the input hash, the pinned catalogue versions, the evidence status and a SHA-256 for every file.",
+      "covers": "archiveSchemaVersion 16",
+      "path": "schemas/archive-manifest/16.json"
+    },
+    {
+      "name": "archive-provenance",
+      "version": "16",
+      "$id": "https://data.atrekos.com/schemas/archive-provenance/16.json",
+      "description": "`provenance.json` of an assessment archive: the only file that carries internal identifiers (with `localKeys`, the map from each local key the rest of the archive uses to its identifier), the approval, the snapshot generations and `pdfsWithDatabaseId`, the frozen PDFs that print the assessment id. Deleting it leaves the rest of the archive verifiable.",
+      "covers": "archiveSchemaVersion 16",
+      "path": "schemas/archive-provenance/16.json"
+    },
+    {
+      "name": "archive-input",
+      "version": "16",
+      "$id": "https://data.atrekos.com/schemas/archive-input/16.json",
+      "description": "The `input/` directory of an assessment archive as one object keyed by file path, YAML files parsed (assets, interfaces and the organisation are named by local keys): answers, mitigations, treatments, quality acceptances, condition hand-overs, the TOE, tracing, the model and catalogue snapshots, and the pinned frameworks when there are any.",
+      "covers": "archiveSchemaVersion 16",
+      "path": "schemas/archive-input/16.json"
+    },
+    {
+      "name": "archive-manifest",
+      "version": "15",
+      "$id": "https://data.atrekos.com/schemas/archive-manifest/15.json",
+      "description": "`manifest.json` of an assessment archive: the engine version, the input hash, the pinned catalogue versions, the evidence status and a SHA-256 for every file.",
+      "covers": "archiveSchemaVersion 15",
+      "path": "schemas/archive-manifest/15.json"
+    },
+    {
+      "name": "archive-provenance",
+      "version": "15",
+      "$id": "https://data.atrekos.com/schemas/archive-provenance/15.json",
+      "description": "`provenance.json` of an assessment archive: the only file that carries internal identifiers (with `localKeys`, the map from each local key the rest of the archive uses to its identifier), the approval, the snapshot generations and `pdfsWithDatabaseId`, the frozen PDFs that print the assessment id. Deleting it leaves the rest of the archive verifiable.",
+      "covers": "archiveSchemaVersion 15",
+      "path": "schemas/archive-provenance/15.json"
+    },
+    {
+      "name": "archive-input",
+      "version": "15",
+      "$id": "https://data.atrekos.com/schemas/archive-input/15.json",
+      "description": "The `input/` directory of an assessment archive as one object keyed by file path, YAML files parsed (assets, interfaces and the organisation are named by local keys): answers, mitigations, treatments, quality acceptances, condition hand-overs, the TOE, tracing, the model and catalogue snapshots, and the pinned frameworks when there are any.",
+      "covers": "archiveSchemaVersion 15",
+      "path": "schemas/archive-input/15.json"
+    },
+    {
+      "name": "archive-manifest",
       "version": "14",
       "$id": "https://data.atrekos.com/schemas/archive-manifest/14.json",
       "description": "`manifest.json` of an assessment archive: the engine version, the input hash, the pinned catalogue versions, the evidence status and a SHA-256 for every file.",
@@ -341,6 +389,14 @@
     },
     {
       "name": "engine-result",
+      "version": "0.16",
+      "$id": "https://data.atrekos.com/schemas/engine-result/0.16.json",
+      "description": "The engine result (`output/engine-result.json`, the API `result` body): initial and residual risks, treatments, quality indicators, tracing, and the report projections including one projection per pinned framework. The projections carry an outcome and a verdict per control; framework text appears only as the framework's own text policy allows.",
+      "covers": "engineVersion 0.16.x",
+      "path": "schemas/engine-result/0.16.json"
+    },
+    {
+      "name": "engine-result",
       "version": "0.15",
       "$id": "https://data.atrekos.com/schemas/engine-result/0.15.json",
       "description": "The engine result (`output/engine-result.json`, the API `result` body): initial and residual risks, treatments, quality indicators, tracing, and the report projections including one projection per pinned framework. The projections carry an outcome and a verdict per control; framework text appears only as the framework's own text policy allows.",
@@ -450,6 +506,14 @@
       "description": "The engine result as written by engineVersion 0.2.0, before frameworks became catalogue data: it carries one projection per hard-coded standard. A frozen description for readers of older archives; it is never produced any more.",
       "covers": "engineVersion 0.2.0 (retired)",
       "path": "schemas/engine-result/0.2.json"
+    },
+    {
+      "name": "json-export",
+      "version": "1.11",
+      "$id": "https://data.atrekos.com/schemas/json-export/1.11.json",
+      "description": "The JSON export (`?format=json` and the archive's export): the engine's `JsonExportShape`.",
+      "covers": "JsonExportShape version \"1.11\"",
+      "path": "schemas/json-export/1.11.json"
     },
     {
       "name": "json-export",

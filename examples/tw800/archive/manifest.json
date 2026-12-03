@@ -1,8 +1,8 @@
 {
-  "archiveSchemaVersion": 14,
-  "engineVersion": "0.15.4",
+  "archiveSchemaVersion": 16,
+  "engineVersion": "0.16.1",
   "inputHash": "bafd7f2cbe9ab645",
-  "exportedAt": "2026-11-30T08:36:39.387Z",
+  "exportedAt": "2026-12-03T15:03:12.014Z",
   "pinnedVersions": [
     {
       "label": "Model Version",
@@ -121,42 +121,42 @@
     },
     {
       "path": "output/engine-result.json",
-      "sha256": "db50a39c5e43dd8accdf8ddadaff1d1194a7eea00901ae4bc4e29bbf478a074f",
+      "sha256": "efe5e226731d0951245e690aae22c9011e1a1e58254ad61742dc703d38c54363",
       "bytes": 989673
     },
     {
       "path": "output/reports/assessment-report.pdf",
-      "sha256": "53037d81d0e23a63fbe123904712f26a5c06fce0f109823922f43b6b3422dbf8",
-      "bytes": 2786349
+      "sha256": "027d5809ef3a1714233172e4d38603d7866d40d45365b652a37dfc9f849a9138",
+      "bytes": 2786346
     },
     {
       "path": "output/reports/external/cra.pdf",
-      "sha256": "20e9b2356485988a6158fb8c67f087fac4188ff6125120e34a729c95bdf97959",
-      "bytes": 394658
+      "sha256": "af30a0daa36dd48dce154867b79cb8552e3884e2b2d9488965fa089c38d323b7",
+      "bytes": 534969
     },
     {
       "path": "output/reports/external/iec-62443-4-2.pdf",
-      "sha256": "a536a69102818566150499a95ac6849426d57c680c64a2fe76d6a0c8b4456d6d",
-      "bytes": 1583076
+      "sha256": "d81462fe6189a1a02037242e65ccd3083f794207f27d06ebcece98d022965592",
+      "bytes": 1916476
     },
     {
       "path": "output/reports/external/red.pdf",
-      "sha256": "ccf0aede47187b64262ddcef2c8717c6870f738fae27a6d601d92d508554bd95",
-      "bytes": 1153630
+      "sha256": "934041e680ca94113660446fa3ed1d93ea5ac450e8abb71443fe24f11cd2593e",
+      "bytes": 1333644
     },
     {
       "path": "output/reports/result-summary.pdf",
-      "sha256": "1f665c6295c30315cc31491e59fef384fa3b3886510927fe0243fa780aeb6f27",
-      "bytes": 200508
+      "sha256": "b73963212c54bf0590b0c094a804c2645c1e700f367e662a79f0ea543fbff824",
+      "bytes": 200505
     },
     {
       "path": "output/traceability.xlsx",
-      "sha256": "b35bfca79ac54954d8f81116bbbdf48258b6c626674ec9e1ea76eefed553d004",
-      "bytes": 136733
+      "sha256": "bc3904b56d76ee6af1cc6cd7fb8de2f12f9561b09b5ed4d9982f15add9728e69",
+      "bytes": 146253
     },
     {
       "path": "provenance.json",
-      "sha256": "85381c390fde5ab743a0bec73a90171252ac23e3f2783ae4f56a17dafd637707",
+      "sha256": "8b3ca3ee8fb5afd638740fb89ec2d283a2b6e9c95bc040b5493deefe05cfd6d4",
       "bytes": 3177
     },
     {
@@ -166,8 +166,8 @@
     },
     {
       "path": "regenerate.mjs",
-      "sha256": "9b000bbc1a44c0e26fac583587e1a57442c74b76b56892a4747acfc3e05f90d5",
-      "bytes": 36719
+      "sha256": "0c8f3c0f5e0da92eb0a05fe2bf41995620ac5c7154dabdb377d6462425034e1d",
+      "bytes": 36727
     }
   ]
 }

@@ -170,6 +170,42 @@ footer .generated { font-size: var(--text-xs); line-height: var(--lh-xs); }
     </thead>
     <tbody>
       <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-manifest/16.json">archive-manifest</a><code class="id">https://data.atrekos.com/schemas/archive-manifest/16.json</code></td>
+        <td class="version" data-label="Version">16</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 16</td>
+        <td class="what" data-label="What it describes"><code>manifest.json</code> of an assessment archive: the engine version, the input hash, the pinned catalogue versions, the evidence status and a SHA-256 for every file.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-provenance/16.json">archive-provenance</a><code class="id">https://data.atrekos.com/schemas/archive-provenance/16.json</code></td>
+        <td class="version" data-label="Version">16</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 16</td>
+        <td class="what" data-label="What it describes"><code>provenance.json</code> of an assessment archive: the only file that carries internal identifiers (with <code>localKeys</code>, the map from each local key the rest of the archive uses to its identifier), the approval, the snapshot generations and <code>pdfsWithDatabaseId</code>, the frozen PDFs that print the assessment id. Deleting it leaves the rest of the archive verifiable.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-input/16.json">archive-input</a><code class="id">https://data.atrekos.com/schemas/archive-input/16.json</code></td>
+        <td class="version" data-label="Version">16</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 16</td>
+        <td class="what" data-label="What it describes">The <code>input/</code> directory of an assessment archive as one object keyed by file path, YAML files parsed (assets, interfaces and the organisation are named by local keys): answers, mitigations, treatments, quality acceptances, condition hand-overs, the TOE, tracing, the model and catalogue snapshots, and the pinned frameworks when there are any.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-manifest/15.json">archive-manifest</a><code class="id">https://data.atrekos.com/schemas/archive-manifest/15.json</code></td>
+        <td class="version" data-label="Version">15</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 15</td>
+        <td class="what" data-label="What it describes"><code>manifest.json</code> of an assessment archive: the engine version, the input hash, the pinned catalogue versions, the evidence status and a SHA-256 for every file.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-provenance/15.json">archive-provenance</a><code class="id">https://data.atrekos.com/schemas/archive-provenance/15.json</code></td>
+        <td class="version" data-label="Version">15</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 15</td>
+        <td class="what" data-label="What it describes"><code>provenance.json</code> of an assessment archive: the only file that carries internal identifiers (with <code>localKeys</code>, the map from each local key the rest of the archive uses to its identifier), the approval, the snapshot generations and <code>pdfsWithDatabaseId</code>, the frozen PDFs that print the assessment id. Deleting it leaves the rest of the archive verifiable.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/archive-input/15.json">archive-input</a><code class="id">https://data.atrekos.com/schemas/archive-input/15.json</code></td>
+        <td class="version" data-label="Version">15</td>
+        <td class="covers" data-label="Covers">archiveSchemaVersion 15</td>
+        <td class="what" data-label="What it describes">The <code>input/</code> directory of an assessment archive as one object keyed by file path, YAML files parsed (assets, interfaces and the organisation are named by local keys): answers, mitigations, treatments, quality acceptances, condition hand-overs, the TOE, tracing, the model and catalogue snapshots, and the pinned frameworks when there are any.</td>
+      </tr>
+      <tr>
         <td class="schema" data-label="Schema"><a href="schemas/archive-manifest/14.json">archive-manifest</a><code class="id">https://data.atrekos.com/schemas/archive-manifest/14.json</code></td>
         <td class="version" data-label="Version">14</td>
         <td class="covers" data-label="Covers">archiveSchemaVersion 14</td>
@@ -422,6 +458,12 @@ footer .generated { font-size: var(--text-xs); line-height: var(--lh-xs); }
         <td class="what" data-label="What it describes">The <code>input/</code> directory of an assessment archive as one object keyed by file path, YAML files parsed: answers, mitigations, treatments, quality acceptances, condition hand-overs, the TOE, tracing, the model and catalogue snapshots, and the pinned frameworks when there are any.</td>
       </tr>
       <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/engine-result/0.16.json">engine-result</a><code class="id">https://data.atrekos.com/schemas/engine-result/0.16.json</code></td>
+        <td class="version" data-label="Version">0.16</td>
+        <td class="covers" data-label="Covers">engineVersion 0.16.x</td>
+        <td class="what" data-label="What it describes">The engine result (<code>output/engine-result.json</code>, the API <code>result</code> body): initial and residual risks, treatments, quality indicators, tracing, and the report projections including one projection per pinned framework. The projections carry an outcome and a verdict per control; framework text appears only as the framework's own text policy allows.</td>
+      </tr>
+      <tr>
         <td class="schema" data-label="Schema"><a href="schemas/engine-result/0.15.json">engine-result</a><code class="id">https://data.atrekos.com/schemas/engine-result/0.15.json</code></td>
         <td class="version" data-label="Version">0.15</td>
         <td class="covers" data-label="Covers">engineVersion 0.15.x</td>
@@ -504,6 +546,12 @@ footer .generated { font-size: var(--text-xs); line-height: var(--lh-xs); }
         <td class="version" data-label="Version">0.2</td>
         <td class="covers" data-label="Covers">engineVersion 0.2.0 (retired)</td>
         <td class="what" data-label="What it describes">The engine result as written by engineVersion 0.2.0, before frameworks became catalogue data: it carries one projection per hard-coded standard. A frozen description for readers of older archives; it is never produced any more.</td>
+      </tr>
+      <tr>
+        <td class="schema" data-label="Schema"><a href="schemas/json-export/1.11.json">json-export</a><code class="id">https://data.atrekos.com/schemas/json-export/1.11.json</code></td>
+        <td class="version" data-label="Version">1.11</td>
+        <td class="covers" data-label="Covers">JsonExportShape version &quot;1.11&quot;</td>
+        <td class="what" data-label="What it describes">The JSON export (<code>?format=json</code> and the archive's export): the engine's <code>JsonExportShape</code>.</td>
       </tr>
       <tr>
         <td class="schema" data-label="Schema"><a href="schemas/json-export/1.10.json">json-export</a><code class="id">https://data.atrekos.com/schemas/json-export/1.10.json</code></td>
